@@ -1,37 +1,34 @@
 
-<!-- ====================================================== -->
-<!--              VAISHNAVI PAYGUDE | PROFILE               -->
-<!-- ====================================================== -->
+<!-- ===================================================== -->
+<!--              VAISHNAVI PAYGUDE PROFILE                 -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:090979,50:00B4DB,100:7B2FF7&text=VAISHNAVI%20PAYGUDE&fontSize=42&fontColor=ffffff&animation=fadeIn&stroke=ffffff&strokeWidth=1&desc=DATA%20ENGINEERING%20%7C%20BIG%20DATA%20%7C%20AI%2FML&descSize=16&descAlignY=70"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090979,50:00B4DB,100:7B2FF7&text=VAISHNAVI%20PAYGUDE&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=DATA%20ENGINEERING%20%7C%20BIG%20DATA%20%7C%20AI%2FML&descSize=16&descAlignY=70"/>
 
-<a href="https://github.com/VaishnaviPaygude96">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Vaishnavi+Paygude+%F0%9F%91%8B;Aspiring+Data+Engineer+%F0%9F%9A%80;Exploring+Big+Data+Technologies;Building+Real-Time+Data+Pipelines;Turning+Data+Into+Insights+%F0%9F%93%8A" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=Aspiring+Data+Engineer;Big+Data+%26+AI%2FML+Enthusiast;Building+Real-Time+Data+Pipelines;Turning+Data+Into+Insights"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=VaishnaviPaygude96&label=PROFILE%20VIEWS&color=00B4DB&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/VaishnaviPaygude96?label=Followers&style=for-the-badge&color=7B2FF7"/>
-<img src="https://img.shields.io/github/stars/VaishnaviPaygude96?affiliations=OWNER&style=for-the-badge&color=00B4DB"/>
+<img src="https://komarev.com/ghpvc/?username=VaishnaviPaygude96&label=PROFILE+VIEWS&color=00B4DB&style=for-the-badge"/>
+<img src="https://img.shields.io/github/followers/VaishnaviPaygude96?style=for-the-badge&color=7B2FF7"/>
+<img src="https://img.shields.io/github/stars/VaishnaviPaygude96?style=for-the-badge&color=00B4DB"/>
 
 </div>
 
 ---
 
-<!-- NAVIGATION -->
-
 <div align="center">
 
-[👩‍💻 About](#-about-me) •
-[🛠 Skills](#-technology-stack) •
-[📊 Data Science](#-statistics--pml) •
-[🚀 Projects](#-featured-projects) •
-[📈 GitHub Stats](#-github-analytics) •
-[🎓 Education](#-education) •
-[🤝 Connect](#-lets-connect)
+[About](#-about-me) •
+[Skills](#-technology-stack) •
+[Statistics & PML](#-statistics--predictive-machine-learning) •
+[Data Analysis](#-data-analysis--visualization) •
+[Projects](#-featured-projects) •
+[Analytics](#-github-analytics) •
+[Education](#-education) •
+[Connect](#-lets-connect)
 
 </div>
 
@@ -39,22 +36,22 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" width="155" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="150" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-Hello! I'm **Vaishnavi Paygude**, a Computer Engineering graduate with an Honours specialization in Data Science, currently pursuing **PGCP-BDA at C-DAC**.
+Hello! I'm **Vaishnavi Paygude**, a Computer Engineering graduate with an Honours specialization in Data Science, currently pursuing PGCP-BDA at C-DAC.
 
-I'm passionate about exploring the world of:
+I'm passionate about:
 
-- 📊 Data Analytics and Statistics
-- 🏗️ Data Engineering and ETL Pipelines
-- ⚡ Big Data and Distributed Computing
-- 🤖 Predictive Machine Learning
-- ☁️ Cloud Computing
-- 🔄 Real-Time Data Processing
+- Data Engineering and ETL Pipelines
+- Big Data and Distributed Computing
+- Statistics and Predictive Machine Learning
+- Data Analytics and Visualization
+- Real-Time Data Processing
+- Cloud Computing
 
-I enjoy understanding how data moves, how large-scale systems process it, and how analytical models turn it into meaningful insights.
+I enjoy learning new technologies, building practical projects and solving real-world problems using data.
 
-**My approach:** Learn the concepts → Build projects → Solve real-world problems.
+**My approach:** Learn → Explore → Build → Improve.
 
 <br clear="right"/>
 
@@ -64,33 +61,8 @@ I enjoy understanding how data moves, how large-scale systems process it, and ho
 
 ### 💻 Programming & Query Languages
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,mysql,r" />
-</p>
-
-### 📊 Data Analysis & Visualization
-
 <p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Seaborn-76B900?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-</p>
-
-### 📈 Statistics & Predictive Machine Learning (PML)
-
-<p>
-<img src="https://img.shields.io/badge/Descriptive_Statistics-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Probability-4F46E5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Hypothesis_Testing-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Regression-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Classification-0D9488?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Decision_Trees-16A34A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Ensemble_Learning-9333EA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Neural_Networks-DB2777?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=python,r,mysql"/>
 </p>
 
 ### ⚡ Big Data Technologies
@@ -98,142 +70,141 @@ I enjoy understanding how data moves, how large-scale systems process it, and ho
 <p>
 <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
 <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
-<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
 <img src="https://img.shields.io/badge/HDFS-FFCC00?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
-<img src="https://img.shields.io/badge/Apache_Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black"/>
+<img src="https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black"/>
 </p>
 
 ### 🗄️ SQL & NoSQL Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-<img src="https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+<img src="https://img.shields.io/badge/Apache_Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white"/>
 </p>
 
-### ☁️ Cloud & DevOps
+### ☁️ Cloud & Development Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,linux,docker,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=aws,linux,docker,git,github,vscode"/>
 </p>
 
 ---
 
-## 📊 Statistics & PML
+## 📊 Statistics & Predictive Machine Learning
 
-<details>
-<summary><b>📈 Statistics & Probability</b></summary>
+<div align="center">
 
-- Descriptive Statistics
-- Measures of Central Tendency
-- Measures of Dispersion
-- Probability Distributions
-- Binomial and Normal Distribution
-- Sampling and Hypothesis Testing
-- Correlation and Covariance
-- Statistical Inference
+### 📈 Statistics & Probability
 
-</details>
+<img src="https://img.shields.io/badge/Descriptive_Statistics-1E3A8A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Probability-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Probability_Distributions-3B82F6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hypothesis_Testing-4F46E5?style=flat-square"/>
+<img src="https://img.shields.io/badge/Correlation-6366F1?style=flat-square"/>
+<img src="https://img.shields.io/badge/Statistical_Inference-7C3AED?style=flat-square"/>
 
-<details>
-<summary><b>🤖 Predictive Machine Learning</b></summary>
+### 🤖 Predictive Machine Learning (PML)
 
-- Simple and Multiple Linear Regression
-- Logistic Regression
-- Decision Trees
-- Random Forest
-- AdaBoost and Gradient Boosting
-- Model Evaluation
-- Precision, Recall, F1-Score
-- Gradient Descent and Optimization
-- Neural Networks
+<img src="https://img.shields.io/badge/Linear_Regression-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Logistic_Regression-0E7490?style=flat-square"/>
+<img src="https://img.shields.io/badge/Decision_Trees-0D9488?style=flat-square"/>
+<img src="https://img.shields.io/badge/Random_Forest-059669?style=flat-square"/>
+<img src="https://img.shields.io/badge/Ensemble_Learning-16A34A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gradient_Descent-65A30D?style=flat-square"/>
+<img src="https://img.shields.io/badge/Neural_Networks-9333EA?style=flat-square"/>
+<img src="https://img.shields.io/badge/Model_Evaluation-A855F7?style=flat-square"/>
 
-</details>
+</div>
 
-<details>
-<summary><b>🏗️ Big Data & Data Engineering</b></summary>
+---
 
-- Data Ingestion
-- Batch Processing
-- Stream Processing
-- ETL / ELT Pipelines
-- Distributed Computing
-- Apache Spark and PySpark
-- Hadoop Ecosystem
-- Kafka-based Event Streaming
-- Data Lake Architecture
+## 📉 Data Analysis & Visualization
 
-</details>
+<div align="center">
+
+### 🐍 Data Analysis Libraries
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
+
+### 📊 Visualization Tools
+
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+
+### 🔍 Core Concepts
+
+<img src="https://img.shields.io/badge/Data_Cleaning-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Data_Preprocessing-0E7490?style=flat-square"/>
+<img src="https://img.shields.io/badge/Exploratory_Data_Analysis-0D9488?style=flat-square"/>
+<img src="https://img.shields.io/badge/Feature_Engineering-059669?style=flat-square"/>
+<img src="https://img.shields.io/badge/Data_Visualization-16A34A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Business_Insights-65A30D?style=flat-square"/>
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-### 🔥 Projects I'm Building
-
-</div>
-
 <details open>
-<summary><b>🚕 01. RideFlow – Real-Time Ride-Hailing Data Platform</b></summary>
+<summary><b>🚕 RideFlow – Real-Time Ride-Hailing Data Platform</b></summary>
 
-**A Big Data-based real-time ride-hailing analytics platform.**
+A Big Data-based real-time ride-hailing analytics platform.
 
 **Key Components:**
 - Realistic driver GPS event simulation.
-- Real-time event ingestion using Kafka.
-- Stream ETL and data transformation.
-- Batch ETL processing.
+- Kafka-based event ingestion.
+- Real-time stream ETL.
+- Batch ETL pipelines.
 - Bronze → Silver → Gold architecture.
-- Hot and cold data storage.
+- Hot and cold storage.
 
-**Technology Stack:**
+**Tech Stack:** Python | Kafka | PySpark | Big Data
 
-`Python` `Apache Kafka` `PySpark` `Big Data` `SQL`
-
-[🔗 Explore RideFlow Repository](https://github.com/VaishnaviPaygude96)
+[Explore RideFlow Repository](YOUR_RIDEFLOW_REPO)
 
 </details>
 
 <details>
-<summary><b>💳 02. Customer Lending – Credit Risk & Lending Analytics</b></summary>
+<summary><b>💳 Customer Lending Analytics</b></summary>
 
-**A data-driven project focused on customer lending analysis and understanding lending patterns.**
+Data-driven exploration of customer lending patterns and credit-related information.
 
-**Areas of Focus:**
-- Customer lending data exploration.
+**Key Components:**
 - Data cleaning and preprocessing.
 - Exploratory data analysis.
-- Customer and loan behavior analysis.
-- Predictive modelling and risk analysis.
+- Customer and loan analysis.
+- Statistical insights.
+- Predictive modelling.
 
-**Technology Stack:**
+**Tech Stack:** Python | Pandas | NumPy | Statistics | Machine Learning
 
-`Python` `Pandas` `NumPy` `Statistics` `Machine Learning` `Visualization`
-
-[🔗 Explore Customer Lending Repository](https://github.com/VaishnaviPaygude96)
+[Explore Customer Lending Repository](YOUR_CUSTOMER_LENDING_REPO)
 
 </details>
 
 <details>
-<summary><b>🛒 03. E-Commerce – Exploratory Data Analysis</b></summary>
+<summary><b>🛒 E-Commerce Exploratory Data Analysis</b></summary>
 
-**An exploratory data analysis project to uncover patterns and insights from e-commerce data.**
+Exploring e-commerce data to identify sales trends, customer patterns and business insights.
 
-**Areas of Focus:**
-- Data preprocessing and cleaning.
+**Key Components:**
+- Data preprocessing.
 - Sales and revenue analysis.
 - Customer behavior analysis.
-- Product and category performance.
+- Product performance.
 - Data visualization.
-- Business insights and recommendations.
+- Business recommendations.
 
-**Technology Stack:**
+**Tech Stack:** Python | Pandas | NumPy | Matplotlib | Seaborn
 
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `EDA`
-
-[🔗 Explore E-Commerce EDA Repository](https://github.com/VaishnaviPaygude96)
+[Explore E-Commerce EDA Repository](YOUR_ECOM_EDA_REPO)
 
 </details>
 
@@ -243,23 +214,37 @@ I enjoy understanding how data moves, how large-scale systems process it, and ho
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=VaishnaviPaygude96&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+<!-- Main GitHub Stats: commits hidden to avoid total commit calculation failure -->
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviPaygude96&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api?username=VaishnaviPaygude96&show_icons=true&theme=tokyonight&hide_border=true&hide=commits,contribs&cache_seconds=86400"
+alt="GitHub Statistics"/>
+
+<!-- Language Statistics: Jupyter Notebook excluded -->
+
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviPaygude96&layout=compact&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook&langs_count=8&cache_seconds=86400"
+alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=VaishnaviPaygude96&theme=tokyonight&hide_border=true"/>
+<!-- GitHub Streak -->
+
+<img width="75%"
+src="https://streak-stats.demolab.com?user=VaishnaviPaygude96&theme=tokyonight&hide_border=true"
+alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Activity
+## 📅 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/VaishnaviPaygude96/VaishnaviPaygude96/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
+<img width="100%"
+src="https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviPaygude96&theme=tokyo-night&hide_border=true&area=true"
+alt="Contribution Activity Graph"/>
 
 </div>
 
@@ -268,26 +253,27 @@ I enjoy understanding how data moves, how large-scale systems process it, and ho
 ## 🎓 Education & Achievements
 
 <details>
-<summary><b>🎓 Education</b></summary>
+<summary><b>🎓 Bachelor of Engineering</b></summary>
 
-**Bachelor of Engineering – Computer Engineering**
+- Computer Engineering
+- Honours Specialization in Data Science
+- Aggregate CGPA: 9.00
 
-- Honours specialization in Data Science.
-- Aggregate CGPA: 9.00.
+</details>
 
-**C-DAC – PGCP-BDA**
+<details>
+<summary><b>📚 C-DAC – PGCP-BDA</b></summary>
 
-- Post Graduate Certificate Programme in Big Data Analytics.
-- C-DAC Mumbai.
+- Post Graduate Certificate Programme in Big Data Analytics
+- C-DAC Mumbai
 
 </details>
 
 <details>
 <summary><b>🏆 Achievements</b></summary>
 
-- 🥇 DBMS Module Topper at C-DAC.
-- 🏅 LPF Scholarship recipient during higher secondary education.
-- 📚 Continuous learning in Big Data and Data Engineering.
+- DBMS Module Topper at C-DAC.
+- LPF Scholarship recipient during higher secondary education.
 
 </details>
 
@@ -295,21 +281,18 @@ I enjoy understanding how data moves, how large-scale systems process it, and ho
 
 ## 🎯 Currently Exploring
 
-<div align="center">
-
-| Area | Focus |
-|:---:|:---|
-| 🏗️ Data Engineering | Scalable ETL Pipelines |
-| ⚡ Big Data | Spark, Hadoop, Kafka |
-| ☁️ Cloud | AWS Services |
-| 🤖 Machine Learning | Predictive Modelling |
-| 📊 Analytics | Statistical Analysis |
-
-</div>
+| Domain | Focus |
+|---|---|
+| Data Engineering | ETL / ELT Pipelines |
+| Big Data | Spark, Hadoop, Kafka |
+| Databases | SQL and NoSQL |
+| Cloud | AWS |
+| Machine Learning | Predictive Modelling |
+| Analytics | Statistics and EDA |
 
 ---
 
-## 🤝 Let's Connect!
+## 🤝 Let's Connect
 
 <div align="center">
 
@@ -329,7 +312,7 @@ I enjoy understanding how data moves, how large-scale systems process it, and ho
 
 <div align="center">
 
-### 💡 "Data is more than numbers — it's an opportunity to discover, innovate and solve."
+### 💡 Turning Data Into Insights, and Ideas Into Solutions.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00B4DB,100:7B2FF7&height=120&section=footer"/>
 

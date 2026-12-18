@@ -1,199 +1,202 @@
-# 👋 Hi, I'm Vaishnavi Paygude!
 
-### 💻 Computer Engineering Graduate | PGCP-DBDA @ C-DAC Kharghar | Data & AI Enthusiast
+<!-- ========== HEADER ========== -->
 
-I'm a **Computer Engineering graduate with Honours in Data Science**, currently pursuing **PGCP-DBDA (Big Data Analytics) at C-DAC Kharghar, Mumbai**.
+<div align="center">
 
-I'm passionate about **Data Analytics, Big Data, Machine Learning, and AI**. I enjoy working with data, solving real-world problems, and building practical solutions using Python, SQL, Power BI, and Machine Learning.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Vaishnavi%20Paygude&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Engineering%20%7C%20Big%20Data%20%7C%20AI%2FML&descAlignY=58&descSize=17" width="100%"/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Aspiring+Data+Engineer;Big+Data+%26+AI%2FML+Enthusiast;Building+Real-World+Data+Solutions;Learning+%7C+Building+%7C+Growing" />
 
-## 🧠 About Me
+<br/>
 
-* 🎓 B.E. **Computer Engineering with Honours in Data Science**
-* 🎓 Currently pursuing **PGCP-DBDA (Big Data Analytics)** at **C-DAC Kharghar, Mumbai**
-* 📊 Interested in **Data Analytics, Big Data, Machine Learning & AI**
-* 💻 Knowledge of **Python, Java, C++, R & SQL**
-* 🧩 Practicing **Data Structures & Algorithms**
-* 📈 Experienced with **Power BI, Excel & Data Visualization**
-* 🌐 Building applications using **Flask**
-* 🤖 Exploring **Machine Learning & Artificial Intelligence**
-* 💡 Interested in solving real-world problems through technology and data
+<a href="https://github.com/VaishnaviPaygude96">
+<img src="https://komarev.com/ghpvc/?username=VaishnaviPaygude96&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" />
+</a>
+
+</div>
 
 ---
 
-# 🛠️ Tech Stack
+## 👩‍💻 About Me
 
-### 💻 Programming Languages
+Hello! I'm **Vaishnavi Paygude**, a Computer Engineering graduate with an Honours specialization in Data Science, currently pursuing **PGCP-BDA at C-DAC**.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge\&logo=r\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
+I'm passionate about Data Engineering, Big Data technologies, Artificial Intelligence and Machine Learning.
 
-### 🧩 Core Computer Science
+I enjoy building practical projects, exploring new technologies and solving real-world problems using data.
 
-![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-1F425F?style=for-the-badge)
-
-* Data Structures
-* Algorithms
-* Object-Oriented Programming
-* Problem Solving
-
-### 📊 Data Analytics & Visualization
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=matplotlib\&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-
-### 🤖 Machine Learning & AI
-
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-85C1AE?style=for-the-badge)
-
-* Regression
-* Classification
-* Clustering
-* Exploratory Data Analysis
-* Feature Engineering
-* Natural Language Processing
-
-### 🌐 Web Development
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)
-
-* Flask
-* HTML
-* CSS
-
-### 🔧 Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=white)
+- 🎓 Computer Engineering Graduate
+- 📚 PGCP-BDA – C-DAC
+- 💻 Interested in Data Engineering and Big Data
+- 🌱 Exploring distributed systems and real-time data processing
+- 🎯 Aspiring Data Engineer
+- 🚀 Believe in learning by building!
 
 ---
 
-# 🚀 Featured Projects
+## 🛠️ Technical Skills
 
-## 🚗 Driver Alertness & Stability Detection System
+### Programming Languages
 
-**Final Year Project | IoT + Computer Vision + Sensors**
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,mysql" />
+</p>
 
-Developed a smart driver monitoring and vehicle safety system designed to detect unsafe driving conditions **before the vehicle starts**.
+### Data Science & Analytics
 
-### 🔹 Key Features
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+</p>
 
-* 👤 Driver face verification
-* 😴 Drowsiness detection using **Eye Aspect Ratio (EAR)**
-* 🍺 Alcohol detection using an **MQ-3 alcohol sensor**
-* ❤️ Heart-rate monitoring
-* 🪑 Seat-belt detection
-* 📍 GPS-based location tracking
-* 📱 GSM-based emergency alerts
-* 🔊 Buzzer and LED warning system
-* 🔌 Ignition control using a relay
-* 🖥️ Real-time status display
+### Big Data & Data Engineering
 
-### 🔧 Technologies & Hardware
+<p>
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
+</p>
 
-`Python` `OpenCV` `dlib` `Computer Vision` `Raspberry Pi 4` `MQ-3` `GPS` `GSM` `Sensors`
+### Database & Cloud
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,aws" />
+</p>
 
-## 🎵 Music Recommendation System
+### Development Tools
 
-Built a **content-based music recommendation system** using Natural Language Processing and similarity techniques.
-
-### 🔹 Technologies
-
-`Python` `Pandas` `NLTK` `TF-IDF` `Cosine Similarity`
-
-The system analyzes textual information and recommends songs based on similarity.
-
----
-
-## 📊 SQL Retail Sales Analysis
-
-Analyzed retail sales data using **SQL** to generate meaningful business insights.
-
-### 🔹 Concepts
-
-`SQL` `Data Analysis` `Aggregations` `Joins` `Filtering` `Business Insights`
-
----
-
-## 📈 Power BI Sales Dashboard
-
-Created an interactive **Power BI dashboard** to analyze sales performance, trends, KPIs, and business metrics.
-
-### 🔹 Skills
-
-`Power BI` `Data Cleaning` `Data Visualization` `DAX` `Dashboard Design`
-
----
-
-## 🔍 Exploratory Data Analysis
-
-Performed **EDA** on datasets to discover patterns, trends, relationships, missing values, and anomalies.
-
-### 🔹 Tools
-
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
-
----
-
-# 📚 Currently Learning
-
-* 🐘 Big Data Technologies
-* 🐍 Advanced Python
-* 🗄️ SQL & Database Technologies
-* 📊 Data Analytics
-* 🤖 Machine Learning
-* 🧠 Artificial Intelligence
-* ⚙️ Data Engineering Concepts
-* 🧩 Data Structures & Algorithms
-
----
-
-# 💼 Career Interests
-
-I'm interested in opportunities in:
-
-**Data Analytics • Data Science • Big Data • Machine Learning • AI • Software Development**
-
-I enjoy working with real-world datasets, developing analytical solutions, and continuously improving my technical and problem-solving skills.
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VaishnaviPaygude96&show_icons=true&theme=tokyonight" alt="Vaishnavi's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviPaygude96&layout=compact&theme=tokyonight" alt="Top Languages" />
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker" />
 </p>
 
 ---
 
-# 📫 Connect With Me
+## 🚀 Featured Projects
 
-<p align="left">
-  <a href="https://linkedin.com/in/vaishnavipaygude96">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:paygudevaishnavi9696@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+### 1. RideFlow – Real-Time Ride-Hailing Data Platform
+
+**Focus:** Real-Time Big Data Engineering
+
+- Simulating realistic driver GPS events.
+- Kafka-based event ingestion.
+- Real-time stream processing.
+- Batch ETL pipelines.
+- Bronze, Silver and Gold data architecture.
+
+**Tech Stack:** Python | Apache Kafka | PySpark | Big Data
+
+[View Repository](https://github.com/VaishnaviPaygude96)
+
+### 2. CityCare – Hospital Operations Data Platform
+
+**Focus:** Healthcare Data Engineering
+
+- Hospital operational data processing.
+- ETL pipeline development.
+- Structured data processing.
+- Healthcare analytics.
+
+**Tech Stack:** Python | PySpark | SQL | AWS
+
+[View Repository](https://github.com/VaishnaviPaygude96)
+
+### 3. EV Charging Demand Analytics
+
+**Focus:** Big Data Analytics and Demand Prediction
+
+- EV charging data analysis.
+- Large-scale data processing.
+- Charging demand analytics.
+- Machine learning-based demand prediction.
+
+**Tech Stack:** Python | PySpark | SQL | Machine Learning
+
+[View Repository](https://github.com/VaishnaviPaygude96)
 
 ---
 
-### ⭐ Thanks for visiting my profile!
+## 📊 GitHub Statistics
 
-**Feel free to explore my repositories and connect with me! 🚀**
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=VaishnaviPaygude96&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviPaygude96&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=VaishnaviPaygude96&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviPaygude96&theme=tokyo-night&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🎓 Education
+
+<details>
+<summary><b>🎓 Bachelor of Engineering – Computer Engineering</b></summary>
+
+- Honours Specialization: Data Science
+- Aggregate CGPA: 9.00
+
+</details>
+
+<details>
+<summary><b>📚 PGCP-BDA – C-DAC</b></summary>
+
+- Post Graduate Certificate Programme in Big Data Analytics
+- C-DAC Mumbai
+
+</details>
+
+---
+
+## 🏆 Achievements
+
+- 🥇 DBMS Module Topper at C-DAC.
+- 🏅 LPF Scholarship recipient during higher secondary education.
+- 📚 Strong academic foundation in Computer Engineering.
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/VaishnaviPaygude96">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Turning Data Into Insights, and Ideas Into Solutions."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer"/>
+
+</div>

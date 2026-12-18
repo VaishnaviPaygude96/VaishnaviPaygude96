@@ -1,13 +1,11 @@
 
-<!-- ===================================================== -->
-<!--              VAISHNAVI PAYGUDE PROFILE                 -->
-<!-- ===================================================== -->
+<!-- ================= HEADER ================= -->
 
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090979,50:00B4DB,100:7B2FF7&text=VAISHNAVI%20PAYGUDE&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=DATA%20ENGINEERING%20%7C%20BIG%20DATA%20%7C%20AI%2FML&descSize=16&descAlignY=70"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=Aspiring+Data+Engineer;Big+Data+%26+AI%2FML+Enthusiast;Building+Real-Time+Data+Pipelines;Turning+Data+Into+Insights"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=Data+Engineering+%7C+Big+Data;Exploring+AI+%26+Machine+Learning;Building+Data-Driven+Solutions;Learning+%7C+Building+%7C+Growing"/>
 
 <br/>
 
@@ -19,15 +17,18 @@
 
 ---
 
+<!-- ================= NAVIGATION ================= -->
+
 <div align="center">
 
-[About](#-about-me) •
-[Skills](#-technology-stack) •
-[Statistics & PML](#-statistics--predictive-machine-learning) •
+[About Me](#-about-me) •
+[Technology Stack](#-technology-stack) •
+[Statistics](#-statistics--probability) •
+[PML](#-predictive-machine-learning-pml) •
 [Data Analysis](#-data-analysis--visualization) •
+[Big Data](#-big-data-technologies) •
 [Projects](#-featured-projects) •
-[Analytics](#-github-analytics) •
-[Education](#-education) •
+[GitHub Stats](#-github-analytics) •
 [Connect](#-lets-connect)
 
 </div>
@@ -36,24 +37,24 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" width="150" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+Hello! I'm **Vaishnavi Paygude**, a Computer Engineering graduate with an Honours specialization in Data Science, currently pursuing the **Post Graduate Certificate Programme in Big Data Analytics (PGCP-BDA) at C-DAC**.
 
-Hello! I'm **Vaishnavi Paygude**, a Computer Engineering graduate with an Honours specialization in Data Science, currently pursuing PGCP-BDA at C-DAC.
+My interests lie at the intersection of Data Engineering, Big Data, Data Analytics and Artificial Intelligence. I enjoy understanding how raw data is collected, processed, transformed and converted into meaningful insights.
 
-I'm passionate about:
+I am particularly interested in building data-driven solutions, exploring distributed computing, developing ETL pipelines and applying statistical and machine learning techniques to real-world problems.
 
-- Data Engineering and ETL Pipelines
-- Big Data and Distributed Computing
-- Statistics and Predictive Machine Learning
-- Data Analytics and Visualization
-- Real-Time Data Processing
-- Cloud Computing
+**Areas of Interest**
 
-I enjoy learning new technologies, building practical projects and solving real-world problems using data.
+- 🏗️ Data Engineering – Data Pipelines, ETL/ELT and Data Processing
+- ⚡ Big Data – Distributed Computing, Apache Spark and Hadoop
+- 🔄 Real-Time Processing – Event Streaming and Kafka
+- 📊 Data Analytics – EDA, Statistics and Data Visualization
+- 🤖 Predictive Machine Learning – Regression, Classification and Ensemble Learning
+- ☁️ Cloud Computing – AWS and Cloud-based Data Solutions
 
-**My approach:** Learn → Explore → Build → Improve.
+**Technical Focus:** Python | SQL | PySpark | Apache Spark | Databricks | Kafka | Hadoop | Statistics | Machine Learning
 
-<br clear="right"/>
+I believe in learning by building, continuously strengthening my technical foundation and applying concepts through practical projects.
 
 ---
 
@@ -65,22 +66,23 @@ I enjoy learning new technologies, building practical projects and solving real-
 <img src="https://skillicons.dev/icons?i=python,r,mysql"/>
 </p>
 
-### ⚡ Big Data Technologies
-
-<p>
-<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
-<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-<img src="https://img.shields.io/badge/HDFS-FFCC00?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
-<img src="https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black"/>
-</p>
-
 ### 🗄️ SQL & NoSQL Databases
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
 <img src="https://img.shields.io/badge/Apache_Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white"/>
+</p>
+
+### ⚡ Big Data Technologies
+
+<p>
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/HDFS-FFCC00?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
+<img src="https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black"/>
 </p>
 
 ### ☁️ Cloud & Development Tools
@@ -91,11 +93,9 @@ I enjoy learning new technologies, building practical projects and solving real-
 
 ---
 
-## 📊 Statistics & Predictive Machine Learning
+## 📈 Statistics & Probability
 
 <div align="center">
-
-### 📈 Statistics & Probability
 
 <img src="https://img.shields.io/badge/Descriptive_Statistics-1E3A8A?style=flat-square"/>
 <img src="https://img.shields.io/badge/Probability-2563EB?style=flat-square"/>
@@ -104,7 +104,32 @@ I enjoy learning new technologies, building practical projects and solving real-
 <img src="https://img.shields.io/badge/Correlation-6366F1?style=flat-square"/>
 <img src="https://img.shields.io/badge/Statistical_Inference-7C3AED?style=flat-square"/>
 
-### 🤖 Predictive Machine Learning (PML)
+</div>
+
+<details>
+<summary><b>Explore Statistics Topics</b></summary>
+
+- Descriptive Statistics
+- Measures of Central Tendency – Mean, Median, Mode
+- Measures of Dispersion – Range, IQR, Variance, Standard Deviation
+- Skewness and Kurtosis
+- Probability and Conditional Probability
+- Probability Distributions
+- Binomial Distribution
+- Normal Distribution
+- PMF, PDF and CDF
+- Sampling and Sampling Distributions
+- Hypothesis Testing
+- Correlation and Covariance
+- Statistical Inference
+
+</details>
+
+---
+
+## 🤖 Predictive Machine Learning (PML)
+
+<div align="center">
 
 <img src="https://img.shields.io/badge/Linear_Regression-0891B2?style=flat-square"/>
 <img src="https://img.shields.io/badge/Logistic_Regression-0E7490?style=flat-square"/>
@@ -117,110 +142,160 @@ I enjoy learning new technologies, building practical projects and solving real-
 
 </div>
 
+<details>
+<summary><b>Explore Machine Learning Topics</b></summary>
+
+**Regression**
+- Simple Linear Regression
+- Multiple Linear Regression
+- Polynomial Regression
+- Logistic Regression
+
+**Classification**
+- Decision Trees
+- Random Forest
+- Classification Metrics
+- Confusion Matrix
+
+**Ensemble Learning**
+- Bagging
+- Boosting
+- AdaBoost
+- Gradient Boosting
+
+**Optimization**
+- Batch Gradient Descent
+- Stochastic Gradient Descent
+- Mini-Batch Gradient Descent
+- Momentum
+- AdaGrad
+- RMSProp
+- Adam Optimizer
+
+**Neural Networks**
+- Artificial Neural Networks
+- Forward Propagation
+- Backpropagation
+- Loss Functions
+- Weight and Bias Updates
+
+**Model Evaluation**
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC
+- Overfitting and Underfitting
+
+</details>
+
 ---
 
-## 📉 Data Analysis & Visualization
+## 📊 Data Analysis & Visualization
 
 <div align="center">
 
-### 🐍 Data Analysis Libraries
+### Data Analysis Libraries
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
 
-### 📊 Visualization Tools
+### Visualization Tools
 
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 
-### 🔍 Core Concepts
-
-<img src="https://img.shields.io/badge/Data_Cleaning-0891B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Data_Preprocessing-0E7490?style=flat-square"/>
-<img src="https://img.shields.io/badge/Exploratory_Data_Analysis-0D9488?style=flat-square"/>
-<img src="https://img.shields.io/badge/Feature_Engineering-059669?style=flat-square"/>
-<img src="https://img.shields.io/badge/Data_Visualization-16A34A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Business_Insights-65A30D?style=flat-square"/>
-
 </div>
+
+<details>
+<summary><b>Explore Data Analysis Concepts</b></summary>
+
+- Data Collection and Understanding
+- Data Cleaning
+- Data Preprocessing
+- Handling Missing Values
+- Handling Duplicates and Outliers
+- Exploratory Data Analysis (EDA)
+- Univariate Analysis
+- Bivariate Analysis
+- Multivariate Analysis
+- Feature Engineering
+- Data Transformation
+- Data Visualization
+- Business Insights and Interpretation
+
+</details>
 
 ---
 
 ## 🚀 Featured Projects
 
-<details open>
-<summary><b>🚕 RideFlow – Real-Time Ride-Hailing Data Platform</b></summary>
+### 🚕 01. RideFlow – Real-Time Ride-Hailing Data Platform
 
-A Big Data-based real-time ride-hailing analytics platform.
+A real-time Big Data platform designed to simulate ride-hailing operations and process driver location events.
 
-**Key Components:**
-- Realistic driver GPS event simulation.
-- Kafka-based event ingestion.
-- Real-time stream ETL.
-- Batch ETL pipelines.
-- Bronze → Silver → Gold architecture.
-- Hot and cold storage.
+**Key Components**
 
-**Tech Stack:** Python | Kafka | PySpark | Big Data
+- Realistic driver GPS event simulation
+- Kafka-based event ingestion
+- Real-time stream processing
+- Batch ETL pipelines
+- Bronze → Silver → Gold architecture
+- Hot and cold data storage
 
-[Explore RideFlow Repository](YOUR_RIDEFLOW_REPO)
+**Technologies:** Python | Apache Kafka | PySpark | Databricks | Big Data
 
-</details>
-
-<details>
-<summary><b>💳 Customer Lending Analytics</b></summary>
-
-Data-driven exploration of customer lending patterns and credit-related information.
-
-**Key Components:**
-- Data cleaning and preprocessing.
-- Exploratory data analysis.
-- Customer and loan analysis.
-- Statistical insights.
-- Predictive modelling.
-
-**Tech Stack:** Python | Pandas | NumPy | Statistics | Machine Learning
-
-[Explore Customer Lending Repository](YOUR_CUSTOMER_LENDING_REPO)
-
-</details>
-
-<details>
-<summary><b>🛒 E-Commerce Exploratory Data Analysis</b></summary>
-
-Exploring e-commerce data to identify sales trends, customer patterns and business insights.
-
-**Key Components:**
-- Data preprocessing.
-- Sales and revenue analysis.
-- Customer behavior analysis.
-- Product performance.
-- Data visualization.
-- Business recommendations.
-
-**Tech Stack:** Python | Pandas | NumPy | Matplotlib | Seaborn
-
-[Explore E-Commerce EDA Repository](YOUR_ECOM_EDA_REPO)
-
-</details>
+[🔗 View RideFlow Repository](YOUR_RIDEFLOW_REPO)
 
 ---
 
-## 📈 GitHub Analytics
+### 💳 02. Customer Lending Analytics
+
+A data analytics project focused on understanding customer lending patterns and loan-related insights.
+
+**Key Components**
+
+- Data cleaning and preprocessing
+- Exploratory data analysis
+- Customer and loan analysis
+- Statistical analysis
+- Predictive modelling
+
+**Technologies:** Python | Pandas | NumPy | Statistics | Machine Learning
+
+[🔗 View Customer Lending Repository](YOUR_CUSTOMER_LENDING_REPO)
+
+---
+
+### 🛒 03. E-Commerce Exploratory Data Analysis
+
+An EDA project focused on discovering meaningful patterns from e-commerce data.
+
+**Key Components**
+
+- Data preprocessing
+- Sales and revenue analysis
+- Customer behavior analysis
+- Product and category performance
+- Data visualization
+- Business insights
+
+**Technologies:** Python | Pandas | NumPy | Matplotlib | Seaborn
+
+[🔗 View E-Commerce EDA Repository](YOUR_ECOM_EDA_REPO)
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<!-- Main GitHub Stats: commits hidden to avoid total commit calculation failure -->
-
 <img width="49%"
 src="https://github-readme-stats.vercel.app/api?username=VaishnaviPaygude96&show_icons=true&theme=tokyonight&hide_border=true&hide=commits,contribs&cache_seconds=86400"
-alt="GitHub Statistics"/>
-
-<!-- Language Statistics: Jupyter Notebook excluded -->
+alt="GitHub Stats"/>
 
 <img width="49%"
 src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviPaygude96&layout=compact&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook&langs_count=8&cache_seconds=86400"
@@ -228,11 +303,9 @@ alt="Most Used Languages"/>
 
 <br/><br/>
 
-<!-- GitHub Streak -->
-
 <img width="75%"
 src="https://streak-stats.demolab.com?user=VaishnaviPaygude96&theme=tokyonight&hide_border=true"
-alt="GitHub Streak"/>
+alt="GitHub Contribution Streak"/>
 
 </div>
 
@@ -244,51 +317,49 @@ alt="GitHub Streak"/>
 
 <img width="100%"
 src="https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviPaygude96&theme=tokyo-night&hide_border=true&area=true"
-alt="Contribution Activity Graph"/>
+alt="GitHub Activity Graph"/>
 
 </div>
 
 ---
 
-## 🎓 Education & Achievements
+## 🎓 Education
 
 <details>
-<summary><b>🎓 Bachelor of Engineering</b></summary>
+<summary><b>🎓 Bachelor of Engineering – Computer Engineering</b></summary>
 
-- Computer Engineering
 - Honours Specialization in Data Science
 - Aggregate CGPA: 9.00
 
 </details>
 
 <details>
-<summary><b>📚 C-DAC – PGCP-BDA</b></summary>
+<summary><b>📚 PGCP-BDA – C-DAC</b></summary>
 
 - Post Graduate Certificate Programme in Big Data Analytics
 - C-DAC Mumbai
 
 </details>
 
-<details>
-<summary><b>🏆 Achievements</b></summary>
+---
 
-- DBMS Module Topper at C-DAC.
-- LPF Scholarship recipient during higher secondary education.
+## 🏆 Achievements
 
-</details>
+- 🥇 DBMS Module Topper at C-DAC
+- 🏅 LPF Scholarship recipient during higher secondary education
 
 ---
 
 ## 🎯 Currently Exploring
 
-| Domain | Focus |
+| Domain | Focus Areas |
 |---|---|
-| Data Engineering | ETL / ELT Pipelines |
+| Data Engineering | ETL / ELT, Data Pipelines |
 | Big Data | Spark, Hadoop, Kafka |
-| Databases | SQL and NoSQL |
-| Cloud | AWS |
+| Databases | SQL, NoSQL |
+| Cloud | AWS, Cloud Computing |
+| Analytics | Statistics, EDA |
 | Machine Learning | Predictive Modelling |
-| Analytics | Statistics and EDA |
 
 ---
 

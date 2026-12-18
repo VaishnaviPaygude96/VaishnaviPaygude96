@@ -1,14 +1,14 @@
 
-<!-- ===================================================== -->
-<!--                    PROFILE HEADER                     -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                  PROFILE HEADER                    -->
+<!-- ================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0D9488&height=200&section=header&text=Vaishnavi%20Paygude&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineering%20%7C%20Big%20Data%20%7C%20AI%2FML&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:0D9488&height=210&section=header&text=Vaishnavi%20Paygude&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineering%20%7C%20Big%20Data%20%7C%20AI%2FML&descAlignY=60&descSize=18" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Computer+Engineering+Graduate;PGCP-BDA+%40+C-DAC+Mumbai;Exploring+Data+Engineering+%26+Big+Data;Building+Data-Driven+Solutions;Learning+Machine+Learning+%26+Generative+AI" alt="Typing SVG"/>
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Engineering+Graduate;PGCP-BDA+%40+C-DAC+Mumbai;Exploring+Data+Engineering+%26+Big+Data;Building+Data-Driven+Solutions;Learning+Machine+Learning+%26+Generative+AI" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -17,48 +17,82 @@
 <img src="https://komarev.com/ghpvc/?username=VaishnaviPaygude96&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
 </a>
 <a href="https://github.com/VaishnaviPaygude96?tab=followers">
-<img src="https://img.shields.io/github/followers/VaishnaviPaygude96?label=Followers&style=social" alt="GitHub Followers"/>
+<img src="https://img.shields.io/github/followers/VaishnaviPaygude96?label=Followers&style=social" alt="Followers"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/VaishnaviPaygude96">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/vaishnavipaygude96">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 </div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                     ABOUT ME                          -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                 NAVIGATION MENU                    -->
+<!-- ================================================== -->
 
-## 👩‍💻 About Me
+<div align="center">
 
-Hello! I'm a Computer Engineering graduate with an Honours specialization in Data Science, currently pursuing **Post Graduate Certificate Programme in Big Data Analytics (PGCP-BDA) at C-DAC Mumbai**.
+## 🧭 Explore My Portfolio
 
-I am interested in building scalable data solutions, working with large-scale datasets, extracting meaningful insights and exploring intelligent applications using Machine Learning and Generative AI.
+<a href="#about-me"><img src="https://img.shields.io/badge/About_Me-0F172A?style=for-the-badge"/></a>
+<a href="#technical-skills"><img src="https://img.shields.io/badge/Tech_Stack-2563EB?style=for-the-badge"/></a>
+<a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-0D9488?style=for-the-badge"/></a>
+<a href="#learning-journey"><img src="https://img.shields.io/badge/Learning-7C3AED?style=for-the-badge"/></a>
+<a href="#achievements"><img src="https://img.shields.io/badge/Achievements-EA580C?style=for-the-badge"/></a>
+<a href="#github-statistics"><img src="https://img.shields.io/badge/GitHub_Stats-DB2777?style=for-the-badge"/></a>
+<a href="#connect-with-me"><img src="https://img.shields.io/badge/Contact-334155?style=for-the-badge"/></a>
 
-- 🎓 Computer Engineering Graduate | Honours in Data Science
-- 📚 PGCP-BDA Student at C-DAC Mumbai
-- 📊 Interested in Data Engineering, Big Data and AI/ML
-- ⚙️ Exploring distributed data processing and real-time data pipelines
-- 🤖 Learning Machine Learning, Deep Learning and Generative AI
-- 🌱 Continuously learning and building practical projects
-- 🏆 DBMS Module Topper at C-DAC
+</div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                    TECHNICAL SKILLS                   -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                     ABOUT ME                       -->
+<!-- ================================================== -->
+
+## 👩‍💻 About Me
+
+Hello! I'm a Computer Engineering graduate with an Honours specialization in Data Science, currently pursuing the **Post Graduate Certificate Programme in Big Data Analytics (PGCP-BDA) at C-DAC Mumbai**.
+
+I am passionate about working with data, building scalable data solutions, discovering meaningful patterns and exploring intelligent applications using Machine Learning and Generative AI.
+
+- 🎓 Computer Engineering Graduate – Honours in Data Science
+- 📚 PGCP-BDA Student at C-DAC Mumbai
+- 📊 Interested in Data Engineering, Big Data and AI/ML
+- ⚙️ Exploring distributed processing and real-time data pipelines
+- 🤖 Learning Machine Learning, Deep Learning and Generative AI
+- 🏆 DBMS Module Topper at C-DAC
+- 🌱 Believe in continuous learning and practical implementation
+
+---
+
+<!-- ================================================== -->
+<!--                  TECHNICAL SKILLS                  -->
+<!-- ================================================== -->
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+<details>
+<summary><b>🐍 Programming Languages</b></summary>
+<br/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,r,sql" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,r"/>
 
-### Data Analysis & Visualization
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 
-<p>
+</details>
+
+<details>
+<summary><b>📊 Data Analysis & Visualization</b></summary>
+<br/>
+
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
@@ -68,21 +102,26 @@ I am interested in building scalable data solutions, working with large-scale da
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-</p>
 
-### Databases & Data Warehousing
+</details>
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+<details>
+<summary><b>🗄️ Databases & Data Warehousing</b></summary>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+
 <img src="https://img.shields.io/badge/Apache_Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black"/>
 <img src="https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white"/>
 <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white"/>
 <img src="https://img.shields.io/badge/Delta_Lake-003366?style=for-the-badge"/>
-</p>
 
-### Big Data & Data Engineering
+</details>
 
-<p>
+<details>
+<summary><b>⚡ Big Data & Data Engineering</b></summary>
+<br/>
+
 <img src="https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
 <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
 <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
@@ -91,108 +130,132 @@ I am interested in building scalable data solutions, working with large-scale da
 <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
 <img src="https://img.shields.io/badge/HDFS-66CCFF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MapReduce-FFB000?style=for-the-badge"/>
-</p>
 
-### Machine Learning & Deep Learning
+</details>
 
-<p>
+<details>
+<summary><b>🤖 Machine Learning & Deep Learning</b></summary>
+<br/>
+
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge"/>
-</p>
 
-### Generative AI
+</details>
 
-<p>
+<details>
+<summary><b>🧠 Generative AI & NLP</b></summary>
+<br/>
+
 <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SLMs-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/RAG-0D9488?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Agentic_AI-EA580C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/NLP-2563EB?style=for-the-badge"/>
-</p>
 
-### Cloud, Development & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,linux,git,github,docker,vscode" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
-
----
-
-<!-- ===================================================== -->
-<!--                 STATISTICS & PROBABILITY              -->
-<!-- ===================================================== -->
-
-## 📐 Statistics & Probability
+</details>
 
 <details>
-<summary><b>Explore Statistical Concepts</b></summary>
+<summary><b>☁️ Cloud, Development & Tools</b></summary>
+<br/>
 
-### Descriptive Statistics
-- Mean, Median and Mode
-- Measures of Central Tendency
-- Range, Variance and Standard Deviation
-- Interquartile Range (IQR)
-- Skewness and Kurtosis
-- Descriptive Summaries
+<img src="https://skillicons.dev/icons?i=aws,linux,git,github,docker,vscode"/>
 
-### Probability
-- Probability Theory
-- Conditional Probability
-- Bayes' Theorem
-- Central Limit Theorem
-
-### Probability Distributions
-- Normal Distribution
-- Binomial Distribution
-- Poisson Distribution
-- Discrete and Continuous Distributions
-
-### Statistical Inference
-- Sampling and Estimation
-- Confidence Intervals
-- Hypothesis Testing
-- Type I and Type II Errors
-- One-tailed and Two-tailed Tests
-
-### Hypothesis Testing
-- t-Test
-- ANOVA
-- Chi-Square Test
-- U-Test
-
-### Relationship Analysis
-- Correlation
-- Covariance
-- Outlier Detection
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 
 </details>
 
 ---
 
-<!-- ===================================================== -->
-<!--              PREDICTIVE MACHINE LEARNING              -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--               STATISTICS & PROBABILITY              -->
+<!-- ================================================== -->
+
+## 📐 Statistics & Probability
+
+<details>
+<summary><b>📊 Descriptive Statistics</b></summary>
+
+- Mean, Median and Mode
+- Measures of Central Tendency
+- Range and Interquartile Range
+- Variance and Standard Deviation
+- Skewness and Kurtosis
+- Descriptive Summaries
+
+</details>
+
+<details>
+<summary><b>🎲 Probability & Distributions</b></summary>
+
+- Probability Theory
+- Conditional Probability
+- Bayes' Theorem
+- Central Limit Theorem
+- Normal Distribution
+- Binomial Distribution
+- Poisson Distribution
+- Discrete and Continuous Distributions
+
+</details>
+
+<details>
+<summary><b>📈 Statistical Inference</b></summary>
+
+- Sampling and Estimation
+- Confidence Intervals
+- Hypothesis Testing
+- Type I and Type II Errors
+- One-tailed and Two-tailed Tests
+- Parametric Tests
+- Non-parametric Tests
+- t-Test
+- ANOVA
+- Chi-Square Test
+- U-Test
+
+</details>
+
+<details>
+<summary><b>🔗 Relationship Analysis</b></summary>
+
+- Correlation
+- Covariance
+- Outlier Detection
+- Simulation and Risk Analysis
+- Factor Analysis
+- Statistical Inference
+
+</details>
+
+---
+
+<!-- ================================================== -->
+<!--              PREDICTIVE MACHINE LEARNING            -->
+<!-- ================================================== -->
 
 ## 🧠 Predictive Machine Learning
 
 <details>
-<summary><b>Explore Machine Learning Concepts</b></summary>
+<summary><b>Machine Learning Fundamentals</b></summary>
 
-### Machine Learning Fundamentals
 - Supervised Learning
 - Unsupervised Learning
 - Semi-supervised Learning
-- Bias-Complexity Trade-off
 - PAC Learning
+- Bias-Complexity Trade-off
 - VC Dimension
-- Regularization
+- Regularization and Stability
 - Model Selection and Validation
+- Information Theory
 
-### Supervised Learning
+</details>
+
+<details>
+<summary><b>Supervised Learning</b></summary>
 
 **Regression**
 - Linear Regression
@@ -205,14 +268,22 @@ I am interested in building scalable data solutions, working with large-scale da
 - Naïve Bayes
 - Support Vector Machines (SVM)
 
-### Ensemble Learning
+</details>
+
+<details>
+<summary><b>Ensemble Learning</b></summary>
+
 - Random Forest
 - AdaBoost
 - Gradient Boosting
 - XGBoost
 - CatBoost
 
-### Unsupervised Learning
+</details>
+
+<details>
+<summary><b>Unsupervised Learning</b></summary>
+
 - K-Means Clustering
 - Hierarchical Clustering
 - Principal Component Analysis (PCA)
@@ -220,7 +291,11 @@ I am interested in building scalable data solutions, working with large-scale da
 - Linear Discriminant Analysis (LDA)
 - Random Projections
 
-### Model Evaluation
+</details>
+
+<details>
+<summary><b>Model Evaluation & Predictive Analytics</b></summary>
+
 - Confusion Matrix
 - Accuracy
 - Precision
@@ -229,69 +304,25 @@ I am interested in building scalable data solutions, working with large-scale da
 - ROC-AUC
 - Cross Validation
 - Model Selection
-
-### Advanced Topics
 - Time Series Forecasting
-- Information Theory
-- Predictive Modelling
 - Supervised Segmentation
+- Probability Estimation
 
 </details>
 
 ---
 
-<!-- ===================================================== -->
-<!--                  DATA ANALYSIS                        -->
-<!-- ===================================================== -->
-
-## 📊 Data Analysis
-
-<details>
-<summary><b>Explore Data Analysis Skills</b></summary>
-
-### Libraries
-- Pandas
-- NumPy
-- SciPy
-- Matplotlib
-- Seaborn
-- Plotly
-
-### Concepts
-- Data Collection
-- Data Cleaning
-- Data Preprocessing
-- Exploratory Data Analysis (EDA)
-- Data Wrangling
-- Feature Engineering
-- Statistical Analysis
-- Data Visualization
-- Business Insights
-
-### Business Intelligence
-- Microsoft Excel
-- Pivot Tables
-- Excel Functions and Lookups
-- Tableau
-- Power BI
-- Dashboard Development
-- Reporting and Visualization
-
-</details>
-
----
-
-<!-- ===================================================== -->
-<!--                    DEEP LEARNING                      -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                DEEP LEARNING & GEN AI               -->
+<!-- ================================================== -->
 
 ## 🧬 Deep Learning & Generative AI
 
 <details>
 <summary><b>Deep Learning</b></summary>
 
-- Neural Networks
 - Artificial Neurons
+- Neural Network Architecture
 - Forward Propagation
 - Backpropagation
 - Gradient Descent
@@ -305,13 +336,13 @@ I am interested in building scalable data solutions, working with large-scale da
 - Object Detection
 - Object Segmentation
 - Object Tracking
-- Natural Language Processing (NLP)
+- Natural Language Processing
 - MLOps
 
 </details>
 
 <details>
-<summary><b>Generative AI & LLMs</b></summary>
+<summary><b>Generative AI & Large Language Models</b></summary>
 
 - Transformer Architecture
 - Encoder-Decoder Architecture
@@ -329,59 +360,138 @@ I am interested in building scalable data solutions, working with large-scale da
 
 ---
 
-<!-- ===================================================== -->
-<!--                   MY PROJECTS                         -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                    DATA ANALYSIS                    -->
+<!-- ================================================== -->
 
-## 🚀 Featured Projects
+## 📊 Data Analysis
 
-### 1. RideFlow – Real-Time Ride-Hailing Data Platform
+<details>
+<summary><b>Data Analysis Skills</b></summary>
 
-**Domain:** Real-Time Data Engineering & Big Data
+**Libraries**
+- Pandas
+- NumPy
+- SciPy
+- Matplotlib
+- Seaborn
+- Plotly
 
-A real-time ride-hailing data platform focused on simulating driver movement and building data ingestion and processing workflows.
+**Concepts**
+- Data Collection
+- Data Cleaning
+- Data Preprocessing
+- Exploratory Data Analysis (EDA)
+- Data Wrangling
+- Feature Engineering
+- Statistical Analysis
+- Data Visualization
+- Business Insights
 
-**Key Areas:**
-- Realistic driver GPS event simulation
-- Mumbai road network-based route generation
-- Kafka-based event ingestion
-- Stream ETL processing
-- Batch ETL architecture
-- Bronze, Silver and Gold data layers
-- Hot and cold data storage
+</details>
 
-**Technologies:** Python | Kafka | PySpark | Big Data | Databricks
+<details>
+<summary><b>Business Intelligence & Reporting</b></summary>
 
-🔗 [View Repository](YOUR_RIDEFLOW_REPOSITORY_URL)
+- Microsoft Excel
+- Excel Functions and Formulas
+- Pivot Tables and Lookups
+- Tableau
+- Power BI
+- Dashboard Development
+- Reporting and Visualization
+- LOD Expressions
+
+</details>
 
 ---
 
-### 2. Customer Lending – Credit Risk Analytics
+<!-- ================================================== -->
+<!--                  FEATURED PROJECTS                  -->
+<!-- ================================================== -->
 
-**Domain:** Financial Analytics & Machine Learning
+<a id="featured-projects"></a>
 
-A project focused on customer lending data and analytical exploration of customer and lending-related patterns.
+## 🚀 Featured Projects
 
-**Key Areas:**
-- Customer lending data analysis
-- Data preprocessing and exploration
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🚖 RideFlow</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Real--Time-Data_Engineering-2563EB?style=flat-square"/>
+</p>
+
+Real-time ride-hailing platform focused on simulating driver movement and developing data ingestion and processing workflows.
+
+**Key Areas**
+- Realistic driver GPS simulation
+- Mumbai road network route generation
+- Kafka event ingestion
+- Stream ETL
+- Batch ETL
+- Bronze, Silver and Gold layers
+- Hot and cold storage
+
+**Technologies**
+
+Python | Kafka | PySpark | Databricks
+
+<p align="center">
+<a href="https://github.com/VaishnaviPaygude96/RideFlow-RealTime-RideHailing">
+<img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">💳 Consumer Lending</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Financial-Risk_Analytics-0D9488?style=flat-square"/>
+</p>
+
+Consumer lending analytics project focused on exploring customer and lending-related data to derive meaningful insights and understand credit risk.
+
+**Key Areas**
+- Customer lending analysis
+- Data exploration
+- Data preprocessing
 - Statistical analysis
 - Predictive modelling
 - Analytical insights
 
-**Technologies:** Python | Pandas | NumPy | Scikit-Learn | SQL
+**Technologies**
 
-🔗 [View Repository](YOUR_CUSTOMER_LENDING_REPOSITORY_URL)
+Python | Pandas | NumPy | Scikit-Learn | SQL
 
----
+<p align="center">
+<a href="https://github.com/VaishnaviPaygude96/consumer-lending-risk-analytics">
+<img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
 
-### 3. E-Commerce Exploratory Data Analysis
+</td>
+</tr>
 
-**Domain:** Business Analytics & Data Visualization
+<tr>
+<td colspan="2" valign="top">
 
-An exploratory data analysis project focused on understanding e-commerce data and identifying useful business patterns.
+<h3 align="center">🛒 E-Commerce Exploratory Data Analysis</h3>
 
-**Key Areas:**
+<p align="center">
+<img src="https://img.shields.io/badge/Business-Data_Analytics-7C3AED?style=flat-square"/>
+</p>
+
+An exploratory data analysis project focused on understanding e-commerce data, discovering patterns and deriving business insights.
+
+**Key Areas**
 - Data cleaning and preprocessing
 - Exploratory Data Analysis
 - Statistical summaries
@@ -390,13 +500,23 @@ An exploratory data analysis project focused on understanding e-commerce data an
 
 **Technologies:** Python | Pandas | NumPy | Matplotlib | Seaborn
 
-🔗 [View Repository](YOUR_ECOMMERCE_EDA_REPOSITORY_URL)
+<p align="center">
+<a href="https://github.com/VaishnaviPaygude96/e-com-eda-analysis">
+<img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                    EDUCATION                          -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                    EDUCATION                        -->
+<!-- ================================================== -->
 
 ## 🎓 Education
 
@@ -405,32 +525,46 @@ An exploratory data analysis project focused on understanding e-commerce data an
 | PGCP-BDA | C-DAC Mumbai | Post Graduate Certificate Programme in Big Data Analytics |
 | B.E. Computer Engineering | Engineering College | Honours Specialization in Data Science |
 
-**Undergraduate Academic Performance:** 9.00 CGPA
+**Undergraduate CGPA:** 9.00
 
 ---
 
-<!-- ===================================================== -->
-<!--                    ACHIEVEMENTS                        -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                   ACHIEVEMENTS                       -->
+<!-- ================================================== -->
+
+<a id="achievements"></a>
 
 ## 🏆 Achievements
 
-- 🥇 DBMS Module Topper – C-DAC
-- 🎓 LPF Scholarship Recipient – Higher Secondary Education
-- 📚 Strong academic performance with 9.00 CGPA in Engineering
+<div align="center">
+
+<img src="https://img.shields.io/badge/DBMS_Module_Topper-C--DAC-FFD700?style=for-the-badge&logo=academia&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/LPF_Scholarship-Recipient-0D9488?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Engineering_CGPA-9.00-2563EB?style=for-the-badge"/>
+
+</div>
+
+- DBMS Module Topper at C-DAC.
+- LPF Scholarship recipient during higher secondary education.
+- Achieved an aggregate CGPA of 9.00 in Engineering.
 
 ---
 
-<!-- ===================================================== -->
-<!--                    LEARNING PATH                      -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                 LEARNING JOURNEY                     -->
+<!-- ================================================== -->
 
-## 📚 PGCP-BDA – Learning Roadmap
+<a id="learning-journey"></a>
 
-Currently exploring the following modules as part of the C-DAC PGCP-BDA curriculum.
+## 📚 My Learning Journey – PGCP-BDA
+
+Currently pursuing PGCP-BDA at C-DAC Mumbai, covering the following modules.
 
 <details>
-<summary><b>Module 1 – Linux Programming & Cloud Computing (60 Hours)</b></summary>
+<summary><b>📘 Module 1 – Linux Programming & Cloud Computing (60 Hours)</b></summary>
 
 **Linux Programming**
 - Introduction to Linux OS
@@ -446,7 +580,7 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 - Cloud Computing Basics
 - Cloud Architecture
 - Cloud Characteristics and Benefits
-- Cloud Vendors – AWS, Azure and GCP
+- AWS, Azure and GCP
 - Cloud Components and Providers
 - Organizational Cloud Scenarios
 - Benefits and Limitations
@@ -464,7 +598,7 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 </details>
 
 <details>
-<summary><b>Module 2 – Database Concepts, Data Warehousing & Data Lakes</b></summary>
+<summary><b>🗄️ Module 2 – Database Concepts, Data Warehousing & Data Lakes</b></summary>
 
 **Database Concepts**
 - File System and DBMS
@@ -479,13 +613,12 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 - Query Optimization
 - Conditional Constructs in SQL
 - Database Schema Design
-- Normal Forms
-- ER Diagrams
+- Normal Forms and ER Diagrams
 - Relational Database Modelling
 - PL/SQL
 - Triggers
 
-**Data Collection and Management**
+**Data Collection & Management**
 - Data Collection
 - Systematic Data Gathering
 - Data-Driven Decisions
@@ -506,7 +639,6 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 - Data Lake vs Data Warehouse vs Lakehouse
 - Data Storage Management
 - Data Processing and Transformation
-- Slowly Changing Dimensions
 - Workflow Orchestration
 - Analytics in Data Lakes
 - Delta Lake Case Study with Analytics and AI
@@ -515,7 +647,7 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 </details>
 
 <details>
-<summary><b>Module 3 – Python & R Programming (120 Hours)</b></summary>
+<summary><b>🐍 Module 3 – Python & R Programming (120 Hours)</b></summary>
 
 **Python Programming**
 - Python Programming Basics
@@ -555,17 +687,17 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 - Extracting, Combining and Merging Data Frames
 - Reshaping Data Frames
 - Control Structures
-- Functions – Numeric, Character and Statistical
+- Numeric, Character and Statistical Functions
 - Working with Objects
 - Viewing Objects within Objects
 - Constructing Data Objects
-- R Packages
+- Packages
 - Working with Data Frames
 
 </details>
 
 <details>
-<summary><b>Module 4 – Big Data Technologies (180 Hours)</b></summary>
+<summary><b>⚡ Module 4 – Big Data Technologies (180 Hours)</b></summary>
 
 **Introduction to Big Data**
 - Beyond the Hype
@@ -656,19 +788,19 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 </details>
 
 <details>
-<summary><b>Module 5 – Advanced Analytics using Statistics (90 Hours)</b></summary>
+<summary><b>📐 Module 5 – Advanced Analytics using Statistics (90 Hours)</b></summary>
 
 **Business Analytics**
 - Introduction to Business Analytics using Case Studies
 - Summary Statistics
-- Making Business Decisions Based on Data
+- Making Right Business Decisions Based on Data
 - Statistical Concepts
 - Descriptive Statistics and Its Measures
 - Statistical Interfaces
 
 **Probability and Distributions**
 - Probability Theory
-- Continuous and Discrete Probability Distributions
+- Discrete and Continuous Probability Distributions
 - Normal Distribution
 - Binomial Distribution
 - Poisson Distribution
@@ -684,9 +816,9 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 
 **Hypothesis Testing**
 - Parametric Tests – ANOVA and t-Test
-- Non-Parametric Tests – Chi-Square and U-Test
+- Non-parametric Tests – Chi-Square and U-Test
 
-**Data Exploration and Statistical Analysis**
+**Data Exploration & Statistical Analysis**
 - Data Exploration and Preparation
 - Correlation
 - Covariance
@@ -734,7 +866,7 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 </details>
 
 <details>
-<summary><b>Module 6 – Practical Machine Learning (150 Hours)</b></summary>
+<summary><b>🤖 Module 6 – Practical Machine Learning (150 Hours)</b></summary>
 
 **Machine Learning Fundamentals**
 - Introduction to Machine Learning
@@ -745,17 +877,14 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 - Regularization and Stability
 - Model Selection and Validation
 - Scikit-Learn
-- Machine Learning Taxonomy
 - Supervised Learning
 - Unsupervised Learning
 - Semi-supervised Learning
 - Practical Use Cases of Machine Learning
 
 **Unsupervised Learning**
-- Clustering
 - K-Means and Its Variants
 - Hierarchical Clustering
-- Dimension Reduction
 - PCA
 - Kernel PCA
 - LDA
@@ -773,8 +902,7 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 - SVM
 - XGBoost
 - CatBoost
-- Linear Regression
-- Non-linear Regression
+- Linear and Non-linear Regression
 - Simple and Ensemble Learning
 - Time Series Forecasting
 
@@ -811,7 +939,7 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 </details>
 
 <details>
-<summary><b>Module 7 – Data Visualization, Analysis & Reporting (90 Hours)</b></summary>
+<summary><b>📈 Module 7 – Data Visualization, Analysis & Reporting (90 Hours)</b></summary>
 
 **Business Intelligence**
 - BI Requirements, Content and Management
@@ -846,25 +974,48 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 
 </details>
 
+<div align="center">
+
+### 📚 Curriculum at a Glance
+
+| Module | Duration |
+|:---|:---:|
+| Linux & Cloud Computing | 60 Hrs |
+| Database & Data Lakes | Not specified |
+| Python & R Programming | 120 Hrs |
+| Big Data Technologies | 180 Hrs |
+| Advanced Analytics using Statistics | 90 Hrs |
+| Practical Machine Learning | 150 Hrs |
+| Data Visualization & Reporting | 90 Hrs |
+| **Total Specified Hours** | **690 Hrs** |
+
+</div>
+
 ---
 
-<!-- ===================================================== -->
-<!--                   GITHUB STATISTICS                   -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                  GITHUB STATISTICS                  -->
+<!-- ================================================== -->
 
-## 📊 GitHub Statistics
+<a id="github-statistics"></a>
+
+## 📈 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=VaishnaviPaygude96&show_icons=true&theme=tokyonight&hide_border=true&hide=commits,contribs&cache_seconds=86400" alt="GitHub Stats"/>
+<a href="https://github.com/VaishnaviPaygude96">
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=VaishnaviPaygude96&show_icons=true&theme=tokyonight&hide_border=true&hide=commits,contribs&cache_seconds=86400" alt="GitHub Stats"/>
+</a>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviPaygude96&layout=compact&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook&cache_seconds=86400" alt="Top Languages"/>
+<a href="https://github.com/VaishnaviPaygude96">
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviPaygude96&layout=compact&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook&cache_seconds=86400" alt="Top Languages"/>
+</a>
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=VaishnaviPaygude96&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviPaygude96&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution Graph"/>
 
@@ -872,37 +1023,51 @@ Currently exploring the following modules as part of the C-DAC PGCP-BDA curricul
 
 ---
 
-<!-- ===================================================== -->
-<!--                    CONNECT WITH ME                    -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                   CONNECT WITH ME                   -->
+<!-- ================================================== -->
 
-## 🌐 Connect With Me
+<a id="connect-with-me"></a>
+
+## 🤝 Connect With Me
 
 <div align="center">
 
+### Let's connect and exchange ideas!
+
 <a href="https://github.com/VaishnaviPaygude96">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="YOUR_LINKEDIN_PROFILE_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/vaishnavipaygude96">
+<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL_ADDRESS">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:payguevaishnavi9696@gmail.com">
+<img src="https://img.shields.io/badge/Email-Send_Me_A_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
+<br/><br/>
+
+📧 **Email:** payguevaishnavi9696@gmail.com
+
+💼 **LinkedIn:** [linkedin.com/in/vaishnavipaygude96](https://www.linkedin.com/in/vaishnavipaygude96)
+
+💻 **GitHub:** [github.com/VaishnaviPaygude96](https://github.com/VaishnaviPaygude96)
 
 </div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                       FOOTER                          -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--                       FOOTER                        -->
+<!-- ================================================== -->
 
 <div align="center">
 
 ### 💡 "Turning Data into Insights, and Insights into Impact."
+
+**Thanks for visiting my profile!**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:1D4ED8,100:0F172A&height=120&section=footer" width="100%"/>
 

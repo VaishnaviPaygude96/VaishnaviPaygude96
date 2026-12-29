@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:123C4A,100:5B3FA6&height=230&section=header&text=Vaishnavi%20Paygude&fontSize=48&fontColor=F3F7FF&fontAlignY=38&desc=Big%20Data%20Analytics%20%7C%20Data%20Engineering%20%7C%20AI%2FML&descAlignY=60&descSize=17" width="100%" alt="Vaishnavi Paygude — Big Data Analytics, Data Engineering, and AI/ML"/>
+<a href="#featured-projects" title="Jump to the project explorer"><img src="./assets/profile-aurora.svg" width="100%" alt="Vaishnavi Paygude — click to explore data engineering, analytics, and AI/ML projects"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=7CE7D4&center=true&vCenter=true&width=760&lines=Computer+Engineering+%2B+Data+Science;PGCP-BDA+%40+C-DAC+Mumbai;Building+with+data%2C+one+project+at+a+time;Curious+about+pipelines%2C+analytics+%26+AI" alt="Computer Engineering and Data Science; PGCP-BDA at C-DAC Mumbai; learning through projects"/>
 

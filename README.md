@@ -111,9 +111,9 @@ Pick a lane, open a project card, or expand a track for more context.
 
 <div align="center">
 
-<a href="#data-engineering"><img src="https://img.shields.io/badge/⚡_Pipelines-Explore-7CE7D4?style=for-the-badge&labelColor=0B1020" alt="Jump to data engineering projects"/></a>
-<a href="#analytics-projects"><img src="https://img.shields.io/badge/📊_Analytics-Explore-7CE7D4?style=for-the-badge&labelColor=0B1020" alt="Jump to analytics projects"/></a>
-<a href="#ml-projects"><img src="https://img.shields.io/badge/🤖_ML_&_AI-Explore-B89CFF?style=for-the-badge&labelColor=0B1020" alt="Jump to machine learning projects"/></a>
+<a href="#data-engineering"><img src="https://img.shields.io/badge/Data_Pipelines-Explore-7CE7D4?style=for-the-badge&labelColor=0B1020" alt="Jump to data engineering projects"/></a>
+<a href="#analytics-projects"><img src="https://img.shields.io/badge/Analytics-Explore-7CE7D4?style=for-the-badge&labelColor=0B1020" alt="Jump to analytics projects"/></a>
+<a href="#ml-projects"><img src="https://img.shields.io/badge/ML_AI-Explore-B89CFF?style=for-the-badge&labelColor=0B1020" alt="Jump to machine learning projects"/></a>
 
 </div>
 

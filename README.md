@@ -1,541 +1,184 @@
-
-<!-- ================================================== -->
-<!--                  PROFILE HEADER                    -->
-<!-- ================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:0D9488&height=210&section=header&text=Vaishnavi%20Paygude&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineering%20%7C%20Big%20Data%20%7C%20AI%2FML&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:123C4A,100:5B3FA6&height=230&section=header&text=Vaishnavi%20Paygude&fontSize=48&fontColor=F3F7FF&fontAlignY=38&desc=Big%20Data%20Analytics%20%7C%20Data%20Engineering%20%7C%20AI%2FML&descAlignY=60&descSize=17" width="100%" alt="Vaishnavi Paygude — Big Data Analytics, Data Engineering, and AI/ML"/>
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Engineering+Graduate;PGCP-BDA+%40+C-DAC+Mumbai;Exploring+Data+Engineering+%26+Big+Data;Building+Data-Driven+Solutions;Learning+Machine+Learning+%26+Generative+AI" alt="Typing SVG"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=7CE7D4&center=true&vCenter=true&width=760&lines=Computer+Engineering+%2B+Data+Science;PGCP-BDA+%40+C-DAC+Mumbai;Building+with+data%2C+one+project+at+a+time;Curious+about+pipelines%2C+analytics+%26+AI" alt="Computer Engineering and Data Science; PGCP-BDA at C-DAC Mumbai; learning through projects"/>
 
 <br/>
 
-<a href="https://github.com/VaishnaviPaygude96">
-<img src="https://komarev.com/ghpvc/?username=VaishnaviPaygude96&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</a>
-<a href="https://github.com/VaishnaviPaygude96?tab=followers">
-<img src="https://img.shields.io/github/followers/VaishnaviPaygude96?label=Followers&style=social" alt="Followers"/>
-</a>
+<a href="#about-me"><img src="https://img.shields.io/badge/01-About-0B1020?style=for-the-badge&labelColor=111827&color=7CE7D4" alt="About"/></a>
+<a href="#technical-skills"><img src="https://img.shields.io/badge/02-Skills-0B1020?style=for-the-badge&labelColor=111827&color=7CE7D4" alt="Skills"/></a>
+<a href="#featured-projects"><img src="https://img.shields.io/badge/03-Projects-0B1020?style=for-the-badge&labelColor=111827&color=B89CFF" alt="Projects"/></a>
+<a href="#learning-journey"><img src="https://img.shields.io/badge/04-Learning-0B1020?style=for-the-badge&labelColor=111827&color=B89CFF" alt="Learning journey"/></a>
+<a href="#github-statistics"><img src="https://img.shields.io/badge/05-Activity-0B1020?style=for-the-badge&labelColor=111827&color=FFB86B" alt="GitHub activity"/></a>
+<a href="#connect-with-me"><img src="https://img.shields.io/badge/06-Connect-0B1020?style=for-the-badge&labelColor=111827&color=FFB86B" alt="Contact"/></a>
 
 <br/><br/>
 
 <a href="https://github.com/VaishnaviPaygude96">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github"/>
+<img src="https://komarev.com/ghpvc/?username=VaishnaviPaygude96&label=PROFILE%20VIEWS&color=7CE7D4&style=flat" alt="Profile views"/>
 </a>
-<a href="https://www.linkedin.com/in/vaishnavipaygude96">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<a href="https://github.com/VaishnaviPaygude96?tab=followers">
+<img src="https://img.shields.io/github/followers/VaishnaviPaygude96?label=FOLLOWERS&style=flat&labelColor=111827&color=B89CFF" alt="GitHub followers"/>
 </a>
 
 </div>
 
 ---
 
-<!-- ================================================== -->
-<!--                 NAVIGATION MENU                    -->
-<!-- ================================================== -->
+<a id="about-me"></a>
+## 👋 A little about me
+
+I’m a Computer Engineering graduate with an Honours specialization in Data Science, currently pursuing the **Post Graduate Certificate Programme in Big Data Analytics (PGCP-BDA) at C-DAC Mumbai**.
+
+I’m interested in the path from raw data to useful decisions: shaping reliable pipelines, finding patterns, and exploring practical applications of machine learning and generative AI.
 
 <div align="center">
 
-## 🧭 Explore My Portfolio
-
-<a href="#about-me"><img src="https://img.shields.io/badge/About_Me-0F172A?style=for-the-badge"/></a>
-<a href="#technical-skills"><img src="https://img.shields.io/badge/Tech_Stack-2563EB?style=for-the-badge"/></a>
-<a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-0D9488?style=for-the-badge"/></a>
-<a href="#learning-journey"><img src="https://img.shields.io/badge/Learning-7C3AED?style=for-the-badge"/></a>
-<a href="#achievements"><img src="https://img.shields.io/badge/Achievements-EA580C?style=for-the-badge"/></a>
-<a href="#github-statistics"><img src="https://img.shields.io/badge/GitHub_Stats-DB2777?style=for-the-badge"/></a>
-<a href="#connect-with-me"><img src="https://img.shields.io/badge/Contact-334155?style=for-the-badge"/></a>
+| 🎓 Current chapter | 🧭 Areas I’m exploring | 🏆 A milestone |
+|:---:|:---:|:---:|
+| PGCP-BDA · C-DAC Mumbai | Data Engineering · Big Data · AI/ML | DBMS Module Topper |
 
 </div>
 
 ---
 
-<!-- ================================================== -->
-<!--                     ABOUT ME                       -->
-<!-- ================================================== -->
+<a id="technical-skills"></a>
+## 🧰 The toolkit
 
-## 👩‍💻 About Me
-
-Hello! I'm a Computer Engineering graduate with an Honours specialization in Data Science, currently pursuing the **Post Graduate Certificate Programme in Big Data Analytics (PGCP-BDA) at C-DAC Mumbai**.
-
-I am passionate about working with data, building scalable data solutions, discovering meaningful patterns and exploring intelligent applications using Machine Learning and Generative AI.
-
-- 🎓 Computer Engineering Graduate – Honours in Data Science
-- 📚 PGCP-BDA Student at C-DAC Mumbai
-- 📊 Interested in Data Engineering, Big Data and AI/ML
-- ⚙️ Exploring distributed processing and real-time data pipelines
-- 🤖 Learning Machine Learning, Deep Learning and Generative AI
-- 🏆 DBMS Module Topper at C-DAC
-- 🌱 Believe in continuous learning and practical implementation
-
----
-
-<!-- ================================================== -->
-<!--                  TECHNICAL SKILLS                  -->
-<!-- ================================================== -->
-
-## 🛠️ Technical Skills
+Open a topic to browse the tools and ideas I work with.
 
 <details>
-<summary><b>🐍 Programming Languages</b></summary>
+<summary><b>🐍 Programming & Data Analysis</b></summary>
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,r"/>
-
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+`Python` · `R` · `SQL` · `Pandas` · `NumPy` · `SciPy` · `Matplotlib` · `Seaborn` · `Plotly` · `Excel`
 
 </details>
 
 <details>
-<summary><b>📊 Data Analysis & Visualization</b></summary>
+<summary><b>⚡ Data Engineering & Big Data</b></summary>
 <br/>
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+`Hadoop` · `HDFS` · `Spark` · `PySpark` · `Kafka` · `Airflow` · `Databricks` · `Hive` · `Delta Lake` · `MapReduce`
 
 </details>
 
 <details>
-<summary><b>🗄️ Databases & Data Warehousing</b></summary>
+<summary><b>🗄️ Databases & Warehousing</b></summary>
 <br/>
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
-
-<img src="https://img.shields.io/badge/Apache_Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black"/>
-<img src="https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white"/>
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white"/>
-<img src="https://img.shields.io/badge/Delta_Lake-003366?style=for-the-badge"/>
+`MySQL` · `MongoDB` · `Cassandra` · `Snowflake` · `Data Lakes` · `Lakehouse`
 
 </details>
 
 <details>
-<summary><b>⚡ Big Data & Data Engineering</b></summary>
+<summary><b>🤖 Machine Learning, Deep Learning & GenAI</b></summary>
 <br/>
 
-<img src="https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
-<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/HDFS-66CCFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MapReduce-FFB000?style=for-the-badge"/>
+`Scikit-learn` · `TensorFlow` · `PyTorch` · `XGBoost` · `CatBoost` · `NLP` · `Transformers` · `LLMs` · `RAG` · `Agentic AI`
 
 </details>
 
 <details>
-<summary><b>🤖 Machine Learning & Deep Learning</b></summary>
+<summary><b>📊 BI, Cloud & Developer Tools</b></summary>
 <br/>
 
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge"/>
-
-</details>
-
-<details>
-<summary><b>🧠 Generative AI & NLP</b></summary>
-<br/>
-
-<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SLMs-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-0D9488?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agentic_AI-EA580C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-2563EB?style=for-the-badge"/>
-
-</details>
-
-<details>
-<summary><b>☁️ Cloud, Development & Tools</b></summary>
-<br/>
-
-<img src="https://skillicons.dev/icons?i=aws,linux,git,github,docker,vscode"/>
-
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+`Power BI` · `Tableau` · `AWS` · `Linux` · `Git` · `GitHub` · `Docker` · `FastAPI` · `VS Code`
 
 </details>
 
 ---
-
-<!-- ================================================== -->
-<!--               STATISTICS & PROBABILITY              -->
-<!-- ================================================== -->
-
-## 📐 Statistics & Probability
-
-<details>
-<summary><b>📊 Descriptive Statistics</b></summary>
-
-- Mean, Median and Mode
-- Measures of Central Tendency
-- Range and Interquartile Range
-- Variance and Standard Deviation
-- Skewness and Kurtosis
-- Descriptive Summaries
-
-</details>
-
-<details>
-<summary><b>🎲 Probability & Distributions</b></summary>
-
-- Probability Theory
-- Conditional Probability
-- Bayes' Theorem
-- Central Limit Theorem
-- Normal Distribution
-- Binomial Distribution
-- Poisson Distribution
-- Discrete and Continuous Distributions
-
-</details>
-
-<details>
-<summary><b>📈 Statistical Inference</b></summary>
-
-- Sampling and Estimation
-- Confidence Intervals
-- Hypothesis Testing
-- Type I and Type II Errors
-- One-tailed and Two-tailed Tests
-- Parametric Tests
-- Non-parametric Tests
-- t-Test
-- ANOVA
-- Chi-Square Test
-- U-Test
-
-</details>
-
-<details>
-<summary><b>🔗 Relationship Analysis</b></summary>
-
-- Correlation
-- Covariance
-- Outlier Detection
-- Simulation and Risk Analysis
-- Factor Analysis
-- Statistical Inference
-
-</details>
-
----
-
-<!-- ================================================== -->
-<!--              PREDICTIVE MACHINE LEARNING            -->
-<!-- ================================================== -->
-
-## 🧠 Predictive Machine Learning
-
-<details>
-<summary><b>Machine Learning Fundamentals</b></summary>
-
-- Supervised Learning
-- Unsupervised Learning
-- Semi-supervised Learning
-- PAC Learning
-- Bias-Complexity Trade-off
-- VC Dimension
-- Regularization and Stability
-- Model Selection and Validation
-- Information Theory
-
-</details>
-
-<details>
-<summary><b>Supervised Learning</b></summary>
-
-**Regression**
-- Linear Regression
-- Non-linear Regression
-
-**Classification**
-- Logistic Regression
-- K-Nearest Neighbors (KNN)
-- Decision Trees
-- Naïve Bayes
-- Support Vector Machines (SVM)
-
-</details>
-
-<details>
-<summary><b>Ensemble Learning</b></summary>
-
-- Random Forest
-- AdaBoost
-- Gradient Boosting
-- XGBoost
-- CatBoost
-
-</details>
-
-<details>
-<summary><b>Unsupervised Learning</b></summary>
-
-- K-Means Clustering
-- Hierarchical Clustering
-- Principal Component Analysis (PCA)
-- Kernel PCA
-- Linear Discriminant Analysis (LDA)
-- Random Projections
-
-</details>
-
-<details>
-<summary><b>Model Evaluation & Predictive Analytics</b></summary>
-
-- Confusion Matrix
-- Accuracy
-- Precision
-- Recall
-- F1-Score
-- ROC-AUC
-- Cross Validation
-- Model Selection
-- Time Series Forecasting
-- Supervised Segmentation
-- Probability Estimation
-
-</details>
-
----
-
-<!-- ================================================== -->
-<!--                DEEP LEARNING & GEN AI               -->
-<!-- ================================================== -->
-
-## 🧬 Deep Learning & Generative AI
-
-<details>
-<summary><b>Deep Learning</b></summary>
-
-- Artificial Neurons
-- Neural Network Architecture
-- Forward Propagation
-- Backpropagation
-- Gradient Descent
-- Optimization Algorithms
-- Deep Feedforward Networks
-- Regularization
-- Convolutional Neural Networks (CNN)
-- Recurrent Neural Networks (RNN)
-- Transfer Learning
-- Autoencoders
-- Object Detection
-- Object Segmentation
-- Object Tracking
-- Natural Language Processing
-- MLOps
-
-</details>
-
-<details>
-<summary><b>Generative AI & Large Language Models</b></summary>
-
-- Transformer Architecture
-- Encoder-Decoder Architecture
-- Attention Mechanisms
-- BERT
-- Large Language Models (LLMs)
-- Small Language Models (SLMs)
-- Reward Models
-- Alignment Strategies
-- Retrieval-Augmented Generation (RAG)
-- LLM Deployment
-- Agentic AI
-
-</details>
-
----
-
-<!-- ================================================== -->
-<!--                    DATA ANALYSIS                    -->
-<!-- ================================================== -->
-
-## 📊 Data Analysis
-
-<details>
-<summary><b>Data Analysis Skills</b></summary>
-
-**Libraries**
-- Pandas
-- NumPy
-- SciPy
-- Matplotlib
-- Seaborn
-- Plotly
-
-**Concepts**
-- Data Collection
-- Data Cleaning
-- Data Preprocessing
-- Exploratory Data Analysis (EDA)
-- Data Wrangling
-- Feature Engineering
-- Statistical Analysis
-- Data Visualization
-- Business Insights
-
-</details>
-
-<details>
-<summary><b>Business Intelligence & Reporting</b></summary>
-
-- Microsoft Excel
-- Excel Functions and Formulas
-- Pivot Tables and Lookups
-- Tableau
-- Power BI
-- Dashboard Development
-- Reporting and Visualization
-- LOD Expressions
-
-</details>
-
----
-
-<!-- ================================================== -->
-<!--                  FEATURED PROJECTS                  -->
-<!-- ================================================== -->
 
 <a id="featured-projects"></a>
+## 🚀 Project explorer
 
-## 🚀 Project Explorer
-
-Choose a track, preview a featured repository, or open a project directly.
+Pick a lane, open a project card, or expand a track for more context.
 
 <div align="center">
 
 <a href="https://github.com/VaishnaviPaygude96/RideFlow-RealTime-RideHailing">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=VaishnaviPaygude96&repo=RideFlow-RealTime-RideHailing&theme=tokyonight&hide_border=true" alt="Open the RideFlow repository"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=VaishnaviPaygude96&repo=RideFlow-RealTime-RideHailing&bg_color=0B1020&title_color=7CE7D4&text_color=C9D4E5&icon_color=B89CFF&border_color=203448&hide_border=true" alt="Click to explore RideFlow, a real-time data engineering project"/>
 </a>
 <a href="https://github.com/VaishnaviPaygude96/consumer-lending-risk-analytics">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=VaishnaviPaygude96&repo=consumer-lending-risk-analytics&theme=tokyonight&hide_border=true" alt="Open the Consumer Lending Risk Analytics repository"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=VaishnaviPaygude96&repo=consumer-lending-risk-analytics&bg_color=0B1020&title_color=7CE7D4&text_color=C9D4E5&icon_color=B89CFF&border_color=203448&hide_border=true" alt="Click to explore Consumer Lending Risk Analytics"/>
 </a>
 <a href="https://github.com/VaishnaviPaygude96/e-com-eda-analysis">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=VaishnaviPaygude96&repo=e-com-eda-analysis&theme=tokyonight&hide_border=true" alt="Open the E-Commerce EDA repository"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=VaishnaviPaygude96&repo=e-com-eda-analysis&bg_color=0B1020&title_color=7CE7D4&text_color=C9D4E5&icon_color=B89CFF&border_color=203448&hide_border=true" alt="Click to explore E-Commerce Exploratory Data Analysis"/>
 </a>
 
 </div>
 
 <div align="center">
 
-<a href="#streaming-data"><img src="https://img.shields.io/badge/⚡_Data_Engineering-Explore-2563EB?style=for-the-badge" alt="Jump to Data Engineering"/></a>
-<a href="#business-analytics"><img src="https://img.shields.io/badge/📊_Analytics-Explore-0D9488?style=for-the-badge" alt="Jump to Analytics"/></a>
-<a href="#applied-ml"><img src="https://img.shields.io/badge/🤖_Machine_Learning-Explore-7C3AED?style=for-the-badge" alt="Jump to Machine Learning"/></a>
+<a href="#data-engineering"><img src="https://img.shields.io/badge/⚡_Pipelines-Explore-7CE7D4?style=for-the-badge&labelColor=0B1020" alt="Jump to data engineering projects"/></a>
+<a href="#analytics-projects"><img src="https://img.shields.io/badge/📊_Analytics-Explore-7CE7D4?style=for-the-badge&labelColor=0B1020" alt="Jump to analytics projects"/></a>
+<a href="#ml-projects"><img src="https://img.shields.io/badge/🤖_ML_&_AI-Explore-B89CFF?style=for-the-badge&labelColor=0B1020" alt="Jump to machine learning projects"/></a>
 
 </div>
 
-<a id="streaming-data"></a>
+<a id="data-engineering"></a>
 <details>
-<summary><b>⚡ Data Engineering & Real-Time Pipelines</b></summary>
-
-### 🚖 RideFlow
+<summary><b>⚡ Data Engineering · RideFlow</b></summary>
 
 A real-time ride-hailing platform focused on simulating driver movement and developing data ingestion and processing workflows.
 
 - Realistic driver GPS simulation and Mumbai road network route generation
-- Kafka event ingestion and stream ETL
-- Batch ETL with Bronze, Silver and Gold layers
+- Kafka event ingestion, stream ETL, and batch ETL
+- Bronze, Silver, and Gold layers
 - Hot and cold storage
 
-**Technologies:** Python · Kafka · PySpark · Databricks
+**Stack:** Python · Kafka · PySpark · Databricks
 
-[![Open RideFlow](https://img.shields.io/badge/Open_RideFlow-181717?style=for-the-badge&logo=github)](https://github.com/VaishnaviPaygude96/RideFlow-RealTime-RideHailing)
-
-</details>
-
-<a id="business-analytics"></a>
-<details>
-<summary><b>📊 Analytics & Business Intelligence</b></summary>
-
-### 💳 Consumer Lending Risk Analytics
-
-Explore customer and lending data to understand credit risk and derive analytical insights.
-
-**Focus:** Data exploration · Preprocessing · Statistical analysis · Predictive modelling
-
-[![Open Consumer Lending](https://img.shields.io/badge/Open_Project-181717?style=for-the-badge&logo=github)](https://github.com/VaishnaviPaygude96/consumer-lending-risk-analytics)
-
-### 🛒 E-Commerce Exploratory Data Analysis
-
-Explore e-commerce data, discover patterns and derive business insights.
-
-**Focus:** Data cleaning · Exploratory analysis · Visualization · Business insights
-
-[![Open E-Commerce EDA](https://img.shields.io/badge/Open_Project-181717?style=for-the-badge&logo=github)](https://github.com/VaishnaviPaygude96/e-com-eda-analysis)
-
-**More analytics projects:** [SQL Retail Sales](https://github.com/VaishnaviPaygude96/SQL_Retail_Sales) · [Sales Dashboard](https://github.com/VaishnaviPaygude96/Sales_Dashboard) · [Bike Store SQL Analysis](https://github.com/VaishnaviPaygude96/bike-store-sql-analysis)
+[![Open RideFlow](https://img.shields.io/badge/OPEN_RIDEFLOW-0B1020?style=for-the-badge&logo=github&logoColor=7CE7D4)](https://github.com/VaishnaviPaygude96/RideFlow-RealTime-RideHailing)
 
 </details>
 
-<a id="applied-ml"></a>
+<a id="analytics-projects"></a>
 <details>
-<summary><b>🤖 Machine Learning & AI</b></summary>
+<summary><b>📊 Analytics · Lending, retail & e-commerce</b></summary>
 
-Browse more projects:
+**Consumer Lending Risk Analytics** — explore lending data, preprocessing, statistical analysis, and predictive modelling.  
+[Open repository](https://github.com/VaishnaviPaygude96/consumer-lending-risk-analytics)
+
+**E-Commerce EDA** — clean and explore e-commerce data, visualize patterns, and derive business insights.  
+[Open repository](https://github.com/VaishnaviPaygude96/e-com-eda-analysis)
+
+**More to explore:** [SQL Retail Sales](https://github.com/VaishnaviPaygude96/SQL_Retail_Sales) · [Sales Dashboard](https://github.com/VaishnaviPaygude96/Sales_Dashboard) · [Bike Store SQL Analysis](https://github.com/VaishnaviPaygude96/bike-store-sql-analysis)
+
+</details>
+
+<a id="ml-projects"></a>
+<details>
+<summary><b>🤖 Machine Learning · Experiments & applications</b></summary>
 
 - [LoanLens ML Hackathon](https://github.com/VaishnaviPaygude96/LoanLens-ML-Hackathon)
 - [Boston Housing Price Prediction](https://github.com/VaishnaviPaygude96/boston-housing-price-prediction)
 - [Music Recommendation System](https://github.com/VaishnaviPaygude96/Music_Recommendation_System)
 
 </details>
----
-
-<!-- ================================================== -->
-<!--                    EDUCATION                        -->
-<!-- ================================================== -->
-
-## 🎓 Education
-
-| Qualification | Institution | Details |
-|---|---|---|
-| PGCP-BDA | C-DAC Mumbai | Post Graduate Certificate Programme in Big Data Analytics |
-| B.E. Computer Engineering | Engineering College | Honours Specialization in Data Science |
-
-**Undergraduate CGPA:** 9.00
 
 ---
 
-<!-- ================================================== -->
-<!--                   ACHIEVEMENTS                       -->
-<!-- ================================================== -->
-
-<a id="achievements"></a>
-
-## 🏆 Achievements
+<a id="education"></a>
+## 🎓 Education & milestones
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/DBMS_Module_Topper-C--DAC-FFD700?style=for-the-badge&logo=academia&logoColor=black"/>
+| Qualification | Focus |
+|:---|:---|
+| **PGCP-BDA · C-DAC Mumbai** | Big Data Analytics |
+| **B.E. Computer Engineering** | Honours specialization in Data Science · **9.00 CGPA** |
 
-<img src="https://img.shields.io/badge/LPF_Scholarship-Recipient-0D9488?style=for-the-badge"/>
+<br/>
 
-<img src="https://img.shields.io/badge/Engineering_CGPA-9.00-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DBMS_Module_Topper-C--DAC-FFB86B?style=for-the-badge&logo=academia&logoColor=0B1020" alt="DBMS Module Topper at C-DAC"/>
+<img src="https://img.shields.io/badge/LPF_Scholarship-Recipient-7CE7D4?style=for-the-badge&labelColor=0B1020" alt="LPF Scholarship recipient"/>
+<img src="https://img.shields.io/badge/Engineering_CGPA-9.00-B89CFF?style=for-the-badge&labelColor=0B1020" alt="Engineering CGPA 9.00"/>
 
 </div>
 
-- DBMS Module Topper at C-DAC.
-- LPF Scholarship recipient during higher secondary education.
-- Achieved an aggregate CGPA of 9.00 in Engineering.
-
 ---
-
-<!-- ================================================== -->
-<!--                 LEARNING JOURNEY                     -->
-<!-- ================================================== -->
 
 <a id="learning-journey"></a>
 
@@ -973,82 +616,51 @@ Currently pursuing PGCP-BDA at C-DAC Mumbai, covering the following modules.
 
 ---
 
-<!-- ================================================== -->
-<!--                  GITHUB STATISTICS                  -->
-<!-- ================================================== -->
-
 <a id="github-statistics"></a>
-
-## 📈 GitHub Statistics
+## 📈 GitHub activity
 
 <div align="center">
 
 <a href="https://github.com/VaishnaviPaygude96">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=VaishnaviPaygude96&show_icons=true&theme=tokyonight&hide_border=true&hide=commits,contribs&cache_seconds=86400" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=VaishnaviPaygude96&show_icons=true&hide=commits,contribs&bg_color=0B1020&title_color=7CE7D4&text_color=C9D4E5&icon_color=B89CFF&border_color=203448&hide_border=true" alt="GitHub profile statistics"/>
 </a>
-
 <a href="https://github.com/VaishnaviPaygude96">
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviPaygude96&layout=compact&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook&cache_seconds=86400" alt="Top Languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviPaygude96&layout=compact&hide=Jupyter%20Notebook&bg_color=0B1020&title_color=7CE7D4&text_color=C9D4E5&icon_color=B89CFF&border_color=203448&hide_border=true" alt="Most used programming languages"/>
 </a>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=VaishnaviPaygude96&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=VaishnaviPaygude96&background=0B1020&border=203448&ring=7CE7D4&fire=FFB86B&currStreakNum=C9D4E5&sideNums=C9D4E5&currStreakLabel=7CE7D4&sideLabels=B89CFF&dates=7B8794&hide_border=true" alt="GitHub contribution streak"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviPaygude96&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviPaygude96&bg_color=0B1020&color=C9D4E5&line=7CE7D4&point=B89CFF&area=true&hide_border=true" width="96%" alt="GitHub contribution activity graph"/>
 
 </div>
 
 ---
-
-<!-- ================================================== -->
-<!--                   CONNECT WITH ME                   -->
-<!-- ================================================== -->
 
 <a id="connect-with-me"></a>
-
-## 🤝 Connect With Me
+## 🤝 Find me around the web
 
 <div align="center">
 
-### Let's connect and exchange ideas!
-
-<a href="https://github.com/VaishnaviPaygude96">
-<img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
 <a href="https://www.linkedin.com/in/vaishnavipaygude96">
-<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0B1020?style=for-the-badge&logo=linkedin&logoColor=7CE7D4&labelColor=0A66C2" alt="Connect on LinkedIn"/>
 </a>
-
 <a href="mailto:payguevaishnavi9696@gmail.com">
-<img src="https://img.shields.io/badge/Email-Send_Me_A_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Say_hello-0B1020?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Send email"/>
+</a>
+<a href="https://github.com/VaishnaviPaygude96">
+<img src="https://img.shields.io/badge/GitHub-Explore_repositories-0B1020?style=for-the-badge&logo=github&logoColor=7CE7D4" alt="Explore GitHub repositories"/>
 </a>
 
 <br/><br/>
 
-📧 **Email:** payguevaishnavi9696@gmail.com
-
-💼 **LinkedIn:** [linkedin.com/in/vaishnavipaygude96](https://www.linkedin.com/in/vaishnavipaygude96)
-
-💻 **GitHub:** [github.com/VaishnaviPaygude96](https://github.com/VaishnaviPaygude96)
+### ✨ Turning data into insights, and insights into impact.
 
 </div>
 
----
-
-<!-- ================================================== -->
-<!--                       FOOTER                        -->
-<!-- ================================================== -->
-
 <div align="center">
-
-### 💡 "Turning Data into Insights, and Insights into Impact."
-
-**Thanks for visiting my profile!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:1D4ED8,100:0F172A&height=120&section=footer" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B3FA6,50:123C4A,100:0B1020&height=125&section=footer" width="100%" alt="Aurora-inspired footer"/>
 </div>

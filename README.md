@@ -412,106 +412,86 @@ I am passionate about working with data, building scalable data solutions, disco
 
 <a id="featured-projects"></a>
 
-## 🚀 Featured Projects
+## 🚀 Project Explorer
+
+Choose a track, preview a featured repository, or open a project directly.
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🚖 RideFlow</h3>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Real--Time-Data_Engineering-2563EB?style=flat-square"/>
-</p>
-
-Real-time ride-hailing platform focused on simulating driver movement and developing data ingestion and processing workflows.
-
-**Key Areas**
-- Realistic driver GPS simulation
-- Mumbai road network route generation
-- Kafka event ingestion
-- Stream ETL
-- Batch ETL
-- Bronze, Silver and Gold layers
-- Hot and cold storage
-
-**Technologies**
-
-Python | Kafka | PySpark | Databricks
-
-<p align="center">
 <a href="https://github.com/VaishnaviPaygude96/RideFlow-RealTime-RideHailing">
-<img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=VaishnaviPaygude96&repo=RideFlow-RealTime-RideHailing&theme=tokyonight&hide_border=true" alt="Open the RideFlow repository"/>
 </a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">💳 Consumer Lending</h3>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Financial-Risk_Analytics-0D9488?style=flat-square"/>
-</p>
-
-Consumer lending analytics project focused on exploring customer and lending-related data to derive meaningful insights and understand credit risk.
-
-**Key Areas**
-- Customer lending analysis
-- Data exploration
-- Data preprocessing
-- Statistical analysis
-- Predictive modelling
-- Analytical insights
-
-**Technologies**
-
-Python | Pandas | NumPy | Scikit-Learn | SQL
-
-<p align="center">
 <a href="https://github.com/VaishnaviPaygude96/consumer-lending-risk-analytics">
-<img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=VaishnaviPaygude96&repo=consumer-lending-risk-analytics&theme=tokyonight&hide_border=true" alt="Open the Consumer Lending Risk Analytics repository"/>
 </a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" valign="top">
-
-<h3 align="center">🛒 E-Commerce Exploratory Data Analysis</h3>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Business-Data_Analytics-7C3AED?style=flat-square"/>
-</p>
-
-An exploratory data analysis project focused on understanding e-commerce data, discovering patterns and deriving business insights.
-
-**Key Areas**
-- Data cleaning and preprocessing
-- Exploratory Data Analysis
-- Statistical summaries
-- Data visualization
-- Business insights
-
-**Technologies:** Python | Pandas | NumPy | Matplotlib | Seaborn
-
-<p align="center">
 <a href="https://github.com/VaishnaviPaygude96/e-com-eda-analysis">
-<img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=VaishnaviPaygude96&repo=e-com-eda-analysis&theme=tokyonight&hide_border=true" alt="Open the E-Commerce EDA repository"/>
 </a>
-</p>
-
-</td>
-</tr>
-</table>
 
 </div>
 
+<div align="center">
+
+<a href="#streaming-data"><img src="https://img.shields.io/badge/⚡_Data_Engineering-Explore-2563EB?style=for-the-badge" alt="Jump to Data Engineering"/></a>
+<a href="#business-analytics"><img src="https://img.shields.io/badge/📊_Analytics-Explore-0D9488?style=for-the-badge" alt="Jump to Analytics"/></a>
+<a href="#applied-ml"><img src="https://img.shields.io/badge/🤖_Machine_Learning-Explore-7C3AED?style=for-the-badge" alt="Jump to Machine Learning"/></a>
+
+</div>
+
+<a id="streaming-data"></a>
+<details>
+<summary><b>⚡ Data Engineering & Real-Time Pipelines</b></summary>
+
+### 🚖 RideFlow
+
+A real-time ride-hailing platform focused on simulating driver movement and developing data ingestion and processing workflows.
+
+- Realistic driver GPS simulation and Mumbai road network route generation
+- Kafka event ingestion and stream ETL
+- Batch ETL with Bronze, Silver and Gold layers
+- Hot and cold storage
+
+**Technologies:** Python · Kafka · PySpark · Databricks
+
+[![Open RideFlow](https://img.shields.io/badge/Open_RideFlow-181717?style=for-the-badge&logo=github)](https://github.com/VaishnaviPaygude96/RideFlow-RealTime-RideHailing)
+
+</details>
+
+<a id="business-analytics"></a>
+<details>
+<summary><b>📊 Analytics & Business Intelligence</b></summary>
+
+### 💳 Consumer Lending Risk Analytics
+
+Explore customer and lending data to understand credit risk and derive analytical insights.
+
+**Focus:** Data exploration · Preprocessing · Statistical analysis · Predictive modelling
+
+[![Open Consumer Lending](https://img.shields.io/badge/Open_Project-181717?style=for-the-badge&logo=github)](https://github.com/VaishnaviPaygude96/consumer-lending-risk-analytics)
+
+### 🛒 E-Commerce Exploratory Data Analysis
+
+Explore e-commerce data, discover patterns and derive business insights.
+
+**Focus:** Data cleaning · Exploratory analysis · Visualization · Business insights
+
+[![Open E-Commerce EDA](https://img.shields.io/badge/Open_Project-181717?style=for-the-badge&logo=github)](https://github.com/VaishnaviPaygude96/e-com-eda-analysis)
+
+**More analytics projects:** [SQL Retail Sales](https://github.com/VaishnaviPaygude96/SQL_Retail_Sales) · [Sales Dashboard](https://github.com/VaishnaviPaygude96/Sales_Dashboard) · [Bike Store SQL Analysis](https://github.com/VaishnaviPaygude96/bike-store-sql-analysis)
+
+</details>
+
+<a id="applied-ml"></a>
+<details>
+<summary><b>🤖 Machine Learning & AI</b></summary>
+
+Browse more projects:
+
+- [LoanLens ML Hackathon](https://github.com/VaishnaviPaygude96/LoanLens-ML-Hackathon)
+- [Boston Housing Price Prediction](https://github.com/VaishnaviPaygude96/boston-housing-price-prediction)
+- [Music Recommendation System](https://github.com/VaishnaviPaygude96/Music_Recommendation_System)
+
+</details>
 ---
 
 <!-- ================================================== -->

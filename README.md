@@ -49,15 +49,43 @@ Click a preview card, or open a track to see project names and their repositorie
 
 <div align="center">
 
-<a href="https://github.com/VaishnaviPaygude96/RideFlow-RealTime-RideHailing">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=VaishnaviPaygude96&repo=RideFlow-RealTime-RideHailing&bg_color=0B1020&title_color=7CE7D4&text_color=C9D4E5&icon_color=B89CFF&border_color=203448&hide_border=true" alt="RideFlow repository card"/>
-</a>
-<a href="https://github.com/VaishnaviPaygude96/consumer-lending-risk-analytics">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=VaishnaviPaygude96&repo=consumer-lending-risk-analytics&bg_color=0B1020&title_color=7CE7D4&text_color=C9D4E5&icon_color=B89CFF&border_color=203448&hide_border=true" alt="Consumer Lending Risk Analytics repository card"/>
-</a>
-<a href="https://github.com/VaishnaviPaygude96/LoanLens-ML-Hackathon">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=VaishnaviPaygude96&repo=LoanLens-ML-Hackathon&bg_color=0B1020&title_color=7CE7D4&text_color=C9D4E5&icon_color=B89CFF&border_color=203448&hide_border=true" alt="LoanLens ML Hackathon repository card"/>
-</a>
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<h3><a href="https://github.com/VaishnaviPaygude96/RideFlow-RealTime-RideHailing">🚖 RideFlow</a></h3>
+
+Real-time ride-hailing data flows built around driver simulation, Kafka ingestion, and stream and batch processing.
+
+<b>Python · Kafka · PySpark · Databricks</b>
+
+<a href="https://github.com/VaishnaviPaygude96/RideFlow-RealTime-RideHailing">Open repository ↗</a>
+
+</td>
+<td width="33%" valign="top">
+
+<h3><a href="https://github.com/VaishnaviPaygude96/consumer-lending-risk-analytics">💳 Consumer Lending Risk Analytics</a></h3>
+
+Explore lending data, study credit-risk patterns, and turn analysis into predictive insights.
+
+<b>Python · SQL · Pandas · Scikit-learn</b>
+
+<a href="https://github.com/VaishnaviPaygude96/consumer-lending-risk-analytics">Open repository ↗</a>
+
+</td>
+<td width="33%" valign="top">
+
+<h3><a href="https://github.com/VaishnaviPaygude96/LoanLens-ML-Hackathon">🧠 LoanLens ML Hackathon</a></h3>
+
+A machine-learning hackathon project. Open the repository to explore the code and project details.
+
+<b>Machine Learning · Hackathon</b>
+
+<a href="https://github.com/VaishnaviPaygude96/LoanLens-ML-Hackathon">Open repository ↗</a>
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -158,11 +186,14 @@ Power BI · Tableau · AWS · Linux · Git · GitHub · Docker · FastAPI · VS 
 
 <div align="center">
 
-<a href="https://github.com/VaishnaviPaygude96">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=VaishnaviPaygude96&show_icons=true&hide=commits,contribs&bg_color=0B1020&title_color=7CE7D4&text_color=C9D4E5&icon_color=B89CFF&border_color=203448&hide_border=true" alt="GitHub profile statistics"/>
+<a href="https://github.com/VaishnaviPaygude96?tab=followers">
+<img src="https://img.shields.io/github/followers/VaishnaviPaygude96?label=Followers&style=for-the-badge&labelColor=0B1020&color=7CE7D4" alt="Live GitHub follower count"/>
 </a>
 <a href="https://github.com/VaishnaviPaygude96">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviPaygude96&layout=compact&hide=Jupyter%20Notebook&bg_color=0B1020&title_color=7CE7D4&text_color=C9D4E5&icon_color=B89CFF&border_color=203448&hide_border=true" alt="Most used languages"/>
+<img src="https://komarev.com/ghpvc/?username=VaishnaviPaygude96&label=Profile%20views&style=for-the-badge&color=B89CFF" alt="Profile view counter"/>
+</a>
+<a href="https://github.com/VaishnaviPaygude96?tab=repositories">
+<img src="https://img.shields.io/badge/Featured_projects-13-FFB86B?style=for-the-badge&labelColor=0B1020&logo=github&logoColor=white" alt="Browse 13 featured project repositories"/>
 </a>
 
 <br/><br/>
